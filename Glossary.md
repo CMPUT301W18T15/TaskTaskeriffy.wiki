@@ -1,5 +1,3 @@
-#Glossary
-
 **Users**: People who have installed and launched an app. 
 (Source: https://www.singular.net/singulars-big-mobile-app-marketing-glossary/)
 
