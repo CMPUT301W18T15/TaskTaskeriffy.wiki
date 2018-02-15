@@ -1,6 +1,3 @@
-# Release Plan
-
-
 ## Release 1
 
 _Coming out on 19 March 2018 at 4:00 PM (Part 4)_
