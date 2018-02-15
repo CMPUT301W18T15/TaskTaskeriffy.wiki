@@ -12,4 +12,9 @@
 
 7. As a task provider, I want to be able to see all the tasks available for bidding within a 5 km radius of me so I may place a bid on tasks that are more convenient. 
 
+8. As a task provider, I want to be able to see all the tasks available for bidding within a 5 km radius of me so I may place a bid on tasks that are more convenient. 
+
+9. As a task requestor, I want to be able to add or edit a task offline as well as online with an option to add pictures so that I may keep my tasks current for the benefit of the task providers. 
+
+10. As a task requestor, I want to be able to conveniently search tasks by keywords so I may find specific tasks along with their requester’s username, title, status, lowest bid so far (if any).
 
