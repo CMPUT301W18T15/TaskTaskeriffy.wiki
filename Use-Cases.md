@@ -8,7 +8,7 @@
 
 5. As a task requestor I want to see the appropriate statuses on the tasks so that I may keep informed about any bids on my tasks or cancellations, assignments and completions.
 
-6. As a task provider, I want to be able to easily see the tasks I have bidded on and their requestor’s details as well as the current lowest bid so I may keep informed about the status of my bid.
+6. As a task provider, I want to be able to easily see the tasks I have bid on and their requestor’s details as well as the current lowest bid so I may keep informed about the status of my bid.
 
 7. As a task provider, I want to be able to easily see the tasks I am assigned to so I may keep informed about the tasks I need to complete.
 
