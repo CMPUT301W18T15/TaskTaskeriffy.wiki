@@ -96,4 +96,4 @@
 |Exceptions | 1. System fails to delete task<br> 2. Task Requester is notified. |
 |Include | |	
 |Extends | |
-|US 01.04.01.<br> As a task requester, I want to delete a task of mine|
+|Related Artifacts |US 01.04.01.<br> As a task requester, I want to delete a task of mine|
