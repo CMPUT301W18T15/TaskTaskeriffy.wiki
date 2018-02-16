@@ -13,10 +13,10 @@
 |Extends | |
 |Related Artifacts | |
 
+<br>
+<br>
 
-
-
-### Searching Tasks
+### Search For Tasks
 
 |Category|Description|
 |--------|-----------|
@@ -30,6 +30,9 @@
 |Include | |
 |Extends | |
 |Related Artifacts | |
+
+<br>
+<br>
 
 ### Placing A Bid
 
