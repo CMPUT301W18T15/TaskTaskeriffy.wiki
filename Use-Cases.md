@@ -419,11 +419,26 @@
 |Extends | N/A |
 |Related Artifacts | [US 08.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#offline-behavior) |
 
+<br>
+<br>
 
+### 24. WOW Factor - In-App Messaging & Calling
 
-
+|Category|Description|
+|--------|-----------|
+|Participating Actors | User |
+|Goal | To sent private messages to other users in the app |
+|Trigger | User would like to communicate with another to discuss tasks |
+|PreCondition| Task Requester has assigned a task to a Task Provider |
+|PostCondition | Message is securely send between the two users. |
+|Flow | 1. User indicated that they would like to send/read a message. <br> 2. The system would retrieve the messages and display them on the screen/send message. <br> 3. User would be able to see the messages on their screen. <br> |
+|Exceptions | 1. User may input invalid message. <br> 1.1 The system will prompt the user to enter a valid message. <br> 1.2 The system will then save this message. <br> 2. System cannot correctly retrieve/store data/ <br> 2.1. The system informs the user of this error. <br> |
+|Include | N/A |
+|Extends | N/A |
+|Related Artifacts | [Wow Factor](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#wow-factor) |
 
 <br>
 <br>
+
 
 
