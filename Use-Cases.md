@@ -83,7 +83,7 @@
 |Flow | 1.Task Requester indicates that they want to add a task. <br> 2. System prompts for Title, Description, and initial status for the task, with option of attaching photos. <br> 3. Requester will enter details of the task.<br> 4. Requester will decide to cancel adding or save it.<br> 5. System will save details and add item to task list, if Requester decide to save. <br> 6. System will cancel and return to the main page, if Requester decide to cancel the adding.|
 |Exceptions | 1. Requester does not fill out mandatory fields or Input doesn’t meet the requirement.<br> 2. System prompts again for details. <br> 3. Requester enters details.<br> 4. System saves details or cancel and return back to main page.<br> 5. <br> 6. System will cancel and return to the main page, if Requester decide to cancel the adding.|
 |Include | |	
-|Extends | |
+|Extends | [View List of All Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#15-view-list-of-all-tasks) |
 |Related Artifacts | [US 01.01.01 - 01.01.03](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics), [US 09.01.01 - 09.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
 
 <br>
@@ -137,8 +137,8 @@
 |PostCondition | System displays attributes of task.|
 |Flow | 1. Task Requester click task from task list . <br> 2. System pull information from database. <br> 3. System displays detail about the task.<br> |
 |Exceptions | 1. Database fails to fetch item.<br> 2. task is not displayed.|
-|Include | N/A |	
-|Extends | N/A |
+|Include | [View Photo](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#7-view-photo) |	
+|Extends | [View List of All Taks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#15-view-list-of-all-tasks), [View List of Bidded Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#16-view-list-of-bidded-tasks), [View Assigned Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#18-view-assigned-tasks), [View myAssigned Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#19-view-myassigned-tasks) |
 |Related Artifacts | [US 01.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics), [US 09.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
 
 <br>
@@ -157,7 +157,7 @@
 |Flow | 1. Task Requester chooses delete option . <br> 2. System asks Task Requester to confirm. <br> 3. Task Requester confirms or cancels .<br> 4. System deletes task.|
 |Exceptions | 1. System fails to delete task<br> 2. Task Requester is notified. |
 |Include | [View Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#view-task) |	
-|Extends | |
+|Extends | [View List of All Taks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#15-view-list-of-all-tasks), [View List of Bidded Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#16-view-list-of-bidded-tasks), [View Assigned Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#18-view-assigned-tasks), [View myAssigned Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#19-view-myassigned-tasks) |
 |Related Artifacts | [US 01.04.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics)|
 
 <br>
@@ -194,8 +194,8 @@
 |PostCondition | A list of tasks that match the keywords entered by the Task Provider would be displayed on screen.|
 |Flow | 1.Task Provider would click on the search bar and type keywords into it. <br> 2. The system would look for and return the task entries that contained these keywords. <br> 3. The system would display these tasks on the screen. <br> 4. The Task Provider may then pick a task if they wish. |
 |Exceptions | 2. The system may crash while searching for tasks matching the keywords. |
-|Include | |
-|Extends | |
+|Include | N/A |
+|Extends | [View myAssigned Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#19-view-myassigned-tasks) |
 |Related Artifacts | [US 04.01.01, US 04.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#searching) |
 
 <br>
@@ -260,14 +260,14 @@
 |Category|Description|
 |--------|-----------|
 |Participating Actors | Task Requester |
-|Goal | View the list of my tasks with status bided|
-|Trigger | Task Requester click to view bided tasks list|
-|PreCondition| Task Requester click view bided task list at main page.|
-|PostCondition | System presents Task Requester’s list of bided task.|
-|Flow | 1. Task Requester click view bided task list at main page. <br> 2. System presents Task Requester’s list of bided task.|
-|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
-|Include | |	
-|Extends | |
+|Goal | View the list of My Tasks |
+|Trigger | Task Requester wants to see all of their tasks |
+|PreCondition| Task Requester has logged in |
+|PostCondition | System presents Task Requester’s list of tasks |
+|Flow | 1. Task Requester logs in. <br> 2. Task requester is taken to a list of all their tasks. <br> |
+|Exceptions | 2. System fails to retrieve data. <br> 2.1 System notify the user.  
+|Include | N/A |	
+|Extends | [User Login](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#2-user-login) |
 |Related Artifacts | [US 05.04.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
 <br>
 <br>
