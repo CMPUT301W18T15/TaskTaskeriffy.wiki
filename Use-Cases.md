@@ -26,7 +26,24 @@
 |PostCondition |User is logged in to use the app|
 |Flow | 1.User registers <br> 2. User enters the  correct username and password to log in <br> 3.   User is logged in|
 |Exceptions | 1. User does not fill out mandatory fields <br> 2. User does not fill out correct username password combination |
-|Include | Login |
+|Include | |
+|Extends | |
+|Related Artifacts | |
+
+<br>
+<br>
+### Update Profile
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | User |
+|Goal | Update contact information|
+|Trigger | User would like to keep his contact information up to date |
+|PreCondition|1. User has registered<br> 2. User has logged in |
+|PostCondition |User’s contact information is updated|
+|Flow | 1.User registers or clicks “log in” <br> 2. User enters correct username and password on “log in” screen <br> 3. User goes to update fields <br> 4. User enters new contact information <br> 5. User’s contact information is updated and saved |
+|Exceptions | System is unable to save the updated contact information |
+|Include | |
 |Extends | |
 |Related Artifacts | |
 
@@ -79,6 +96,23 @@
 |PostCondition | The task should know be updated to reflect the new bid.|
 |Flow | 1.Task Provider should select a task and place their bid. <br> 2. The system should update the task to reflect this information. <br> 3. The new information should be displayed on the app. <br> |
 |Exceptions | 2. The system may crash while searching for tasks matching the keywords. |
+|Include | |
+|Extends | |
+|Related Artifacts | |
+
+<br>
+<br>
+### Accept a Bid
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Requestor |
+|Goal | Task requestor agrees with the money requested by the task provider for a particular task and would like to assign them the task|
+|Trigger | User would like to keep his contact information up to date |
+|PreCondition|1. Task Requestor has logged in <br> 2. Task Requestor has created tasks <br> 3. Task Requestor has at least 1 bid on the task |
+|PostCondition | 1. Task Requestor has succesfully accepted the bid <br> 2. The task changes status to Assigned|
+|Flow | 1. Task Requestor registers or logs in <br> 2. Task Requestor goes to main page to see his tasks <br> 3. Task Requestor clicks on the task (list item) to go to the view page <br> 4. Task Requestor can see all the bids on the view page of the particular task <br> 5. Task Requestor accepts a bid <br> 6. The bid is accepted and the status is changed to assigned |
+|Exceptions |  |
 |Include | |
 |Extends | |
 |Related Artifacts | |
