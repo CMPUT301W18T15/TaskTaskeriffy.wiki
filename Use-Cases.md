@@ -15,6 +15,7 @@
 
 <br>
 <br>
+
 ### User Login
 
 |Category|Description|
@@ -32,6 +33,7 @@
 
 <br>
 <br>
+
 ### Update Profile
 
 |Category|Description|
@@ -49,6 +51,7 @@
 
 <br>
 <br>
+
 ### Add A Picture
 
 |Category|Description|
@@ -102,6 +105,7 @@
 
 <br>
 <br>
+
 ### Accept a Bid
 
 |Category|Description|
@@ -112,6 +116,24 @@
 |PreCondition|1. Task Requestor has logged in <br> 2. Task Requestor has created tasks <br> 3. Task Requestor has at least 1 bid on the task |
 |PostCondition | 1. Task Requestor has succesfully accepted the bid <br> 2. The task changes status to Assigned|
 |Flow | 1. Task Requestor registers or logs in <br> 2. Task Requestor goes to main page to see his tasks <br> 3. Task Requestor clicks on the task (list item) to go to the view page <br> 4. Task Requestor can see all the bids on the view page of the particular task <br> 5. Task Requestor accepts a bid <br> 6. The bid is accepted and the status is changed to assigned |
+|Exceptions |  |
+|Include | |
+|Extends | |
+|Related Artifacts | |
+
+<br>
+<br>
+
+### Reject a Bid
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Requestor |
+|Goal | To reject a bid if unhappy with the price requested or have lower bids |
+|Trigger | Task requestor disagrees with the money requested by the task provider for a particular task and would like to reject their bid |
+|PreCondition| 1. Task Requestor has logged in <br> 2.Task Requestor has created tasks <br> 3. Task Requestor has at least 1 bid on the task |
+|PostCondition | Task Requestor has successfully rejected the bid|
+|Flow | 1. Task Requestor registers or logs in <br> 2. Task Requestor goes to main page to see his tasks <br> 3. Task Requestor clicks on the task (list item) to go to the view page <br> 4. Task Requestor can see all the bids <br> 5. Task Requestor rejects a bid <br> 6. The bid is succesfully rejected |
 |Exceptions |  |
 |Include | |
 |Extends | |
@@ -198,4 +220,6 @@
 |Include | |	
 |Extends | |
 |Related Artifacts | US 01.03.01<br> As a task requester, I want to edit the details for any one of my tasks.<br> US 07.01.01<br> As a task requester, I want to set a task with status: assigned to have status: done, when it is completed. <br> US 07.02.01<br> As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.|
+
+
 
