@@ -8,3 +8,4 @@ This team consists of:
 * [User Stories](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories)`
 
 ## Project Part II
+* [Glossary and Information Sources](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Glossary-and-Information-Sources)
