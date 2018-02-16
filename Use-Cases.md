@@ -3,15 +3,15 @@
 |Category|Description|
 |--------|-----------|
 |Participating Actors | User |
-|Goal | Register for using TaskTaskeriffy|
+|Goal | Register an account on TaskTaskeriffy |
 |Trigger | User would like to request/provide assistance on a task |
-|PreCondition| User has not already registered|
-|PostCondition |User is registered to use the app|
-|Flow | 1.User fills the username, password, contact information fields <br> 2. User clicks register <br> 3.  User is registered to use TaskTaskeriffy |
-|Exceptions | 1. User does not fill out mandatory field <br> 2. System is unable to save the registration |
+|PreCondition| User has not already registered |
+|PostCondition | User is registered to use the app and has an account |
+|Flow | 1. User indicated that they would like to create an account. <br> 2. System prompts user to enter information: username, password, and contact information. <br> 3. User submits requested information. <br> 4. System created account and saves corresponding information. <br> 4. User is now registered for TaskTaskeriffy. <br> |
+|Exceptions | 3. User does not fill out mandatory field/inputs incorrect data <br> 3.1. The System prompts the user to enter data correctly. <br> 3.2 The system saves this information accordingly. <br> 4. System is unable to save the registration |
 |Include | Login |
 |Extends | |
-|Related Artifacts | |
+|Related Artifacts | [US 03.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) |
 
 <br>
 <br>
@@ -21,34 +21,34 @@
 |Category|Description|
 |--------|-----------|
 |Participating Actors | User |
-|Goal | Log in to use TaskTaskeriffy|
-|Trigger | User would like to access his TaskTaskeriffy account |
-|PreCondition| User has registered|
-|PostCondition |User is logged in to use the app|
-|Flow | 1.User registers <br> 2. User enters the  correct username and password to log in <br> 3.   User is logged in|
-|Exceptions | 1. User does not fill out mandatory fields <br> 2. User does not fill out correct username password combination |
+|Goal | Log into personal TaskTaskeriffy account |
+|Trigger | User would like to access their TaskTaskeriffy account |
+|PreCondition| User has registered an account with TaskTaskeriffy |
+|PostCondition | User is logged in to use the app |
+|Flow | 1.User indicates that they would like to log in. <br> 2. System prompts the user to enter their username and password. <br> 3. User enters their username and password to log in. <br> 4. System processes their request and retrieves account information. <br> 5. User is logged in |
+|Exceptions | 3. User does not fill out mandatory fields/fills out incorrect information. <br> 3.1 The system prompts the user to enter/reenter information correctly. <br> 3.2. The system processes their request and retrieves account information. <br> 4. The system does not correctly retrieve their information. <br> |
 |Include | |
 |Extends | |
-|Related Artifacts | |
+|Related Artifacts | [US 03.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) |
 
 <br>
 <br>
 
-### View Profile
+### View Contact Information
 
 
 |Category|Description|
 |--------|-----------|
 |Participating Actors | User |
-|Goal | View profile of other users|
-|Trigger | user click a user to view profile|
-|PreCondition| Owner knows the user name or has the user added.|
-|PostCondition | System presents user the profile.|
-|Flow | 1. user searches user by name or click a selected user’s name. <br> 2. System displays profile showing the selected user’s info.|
-|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
+|Goal | Click on username and view the corresponding contact information |
+|Trigger | Click on username displayed in app |
+|PreCondition| Owner is in the app and would has a username visible to them |
+|PostCondition | The user can see the corresponding contact information |
+|Flow | 1. The user can see a username on screen and clicks it. <br> 2. The system processes the request and retrieves corresponding contact information. <br> 3. The user can know see the contact information on their screen. <br> |
+|Exceptions | 2. System fails to retrieve data. <br> |
 |Include | |	
 |Extends | |
-|Related Artifacts | US 03.03.01<br>As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.|
+|Related Artifacts | [US 03.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile)|
 
 
 ### Update Profile
@@ -56,15 +56,15 @@
 |Category|Description|
 |--------|-----------|
 |Participating Actors | User |
-|Goal | Update contact information|
-|Trigger | User would like to keep his contact information up to date |
-|PreCondition|1. User has registered<br> 2. User has logged in |
-|PostCondition |User’s contact information is updated|
-|Flow | 1.User registers or clicks “log in” <br> 2. User enters correct username and password on “log in” screen <br> 3. User goes to update fields <br> 4. User enters new contact information <br> 5. User’s contact information is updated and saved |
-|Exceptions | System is unable to save the updated contact information |
+|Goal | Update contact information in my own profile |
+|Trigger | User would like to update his contact information. |
+|PreCondition| User is logged into their account |
+|PostCondition | User’s account has updated contact information |
+|Flow | 1. User indicates that they would like to edit their profile. <br> 2. The system prompts them to edit their contact information. <br> 3. System updates their contact information on their account. |
+|Exceptions | 3. System is unable to save the updated contact information |
 |Include | |
 |Extends | |
-|Related Artifacts | |
+|Related Artifacts | [US 03.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) |
 
 <br>
 <br>
@@ -82,7 +82,7 @@
 |Exceptions | 3. File size is too big. <br> 3.1 System prompts the Task Requester to enter a smaller picture. <br> 3.2 Task Requester uploads an appropriate photo. <br> 3.3 System saves photo and attaches it to file.<br> 5. Photo is not correctly stored and presents an error to the Task Requester. <br> |
 |Include | |
 |Extends | |
-|Related Artifacts | |
+|Related Artifacts | [US 09.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs) |
 
 <br>
 <br>
@@ -100,48 +100,48 @@
 |Exceptions | 2. The system may crash while searching for tasks matching the keywords. |
 |Include | |
 |Extends | |
-|Related Artifacts | |
+|Related Artifacts | [US 04.01.01, US 04.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#searching) |
 
 <br>
 <br>
 
-### Placing A Bid
+### Place A Bid
 
 |Category|Description|
 |--------|-----------|
 |Participating Actors | Task Provider |
 |Goal | To place a bid on an available task of their choosing. |
-|Trigger | Task Provider locates a task they would like to provide. |
+|Trigger | Task Provider sees a task they would like to provide. |
 |PreCondition| Task Provider should know what task they wish to provide and the task have a status of available or bidded. |
 |PostCondition | The task should know be updated to reflect the new bid.|
 |Flow | 1.Task Provider should select a task and place their bid. <br> 2. The system should update the task to reflect this information. <br> 3. The new information should be displayed on the app. <br> |
 |Exceptions | 2. The system may crash while searching for tasks matching the keywords. |
 |Include | |
 |Extends | |
-|Related Artifacts | |
+|Related Artifacts | [US 05.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
 
 <br>
 <br>
 
-### Accept a Bid
+### Accept A Bid
 
 |Category|Description|
 |--------|-----------|
 |Participating Actors | Task Requestor |
-|Goal | Task requestor agrees with the money requested by the task provider for a particular task and would like to assign them the task|
-|Trigger | User would like to keep his contact information up to date |
-|PreCondition|1. Task Requestor has logged in <br> 2. Task Requestor has created tasks <br> 3. Task Requestor has at least 1 bid on the task |
-|PostCondition | 1. Task Requestor has succesfully accepted the bid <br> 2. The task changes status to Assigned|
-|Flow | 1. Task Requestor registers or logs in <br> 2. Task Requestor goes to main page to see his tasks <br> 3. Task Requestor clicks on the task (list item) to go to the view page <br> 4. Task Requestor can see all the bids on the view page of the particular task <br> 5. Task Requestor accepts a bid <br> 6. The bid is accepted and the status is changed to assigned |
+|Goal | Task requester agrees with the money requested by the task provider for a particular task and would like to assign them the task |
+|Trigger |Task Requester has been offered a satisfactory bid and would like to accept it |
+|PreCondition| 1. Task Requester has logged in <br> 2. Task Requester has created tasks <br> 3. Task Requester has at least 1 bid on the task |
+|PostCondition | The bid has been successfully accepted and the task changes status to Assigned.|
+|Flow | 1. The Task Requester clicks on a task to view all the bids made. <br> 2. The Task Requester selects the best bid and accepts this one. <br> 3. The system saves the new status of the task and removed all the other bids on this task. 4. The status of the task is changed as the bid has been accepted. |
 |Exceptions |  |
 |Include | |
 |Extends | |
-|Related Artifacts | |
+|Related Artifacts | [US 05.06.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
 
 <br>
 <br>
 
-### Reject a Bid
+### Reject A Bid
 
 |Category|Description|
 |--------|-----------|
@@ -149,12 +149,12 @@
 |Goal | To reject a bid if unhappy with the price requested or have lower bids |
 |Trigger | Task requestor disagrees with the money requested by the task provider for a particular task and would like to reject their bid |
 |PreCondition| 1. Task Requestor has logged in <br> 2.Task Requestor has created tasks <br> 3. Task Requestor has at least 1 bid on the task |
-|PostCondition | Task Requestor has successfully rejected the bid|
-|Flow | 1. Task Requestor registers or logs in <br> 2. Task Requestor goes to main page to see his tasks <br> 3. Task Requestor clicks on the task (list item) to go to the view page <br> 4. Task Requestor can see all the bids <br> 5. Task Requestor rejects a bid <br> 6. The bid is succesfully rejected |
+|PostCondition | Task Requester has successfully rejected the bid |
+|Flow | 1. Task Requester registers or logs in/ <br> 2. Task Requester goes to main page to see their tasks <br> 3. Task Requester clicks on the task to go to the view page <br> 4. Task Requester can see all the bids <br> 5. Task Requester rejects a bid <br> 6. The bid is successfully rejected |
 |Exceptions |  |
 |Include | |
 |Extends | |
-|Related Artifacts | |
+|Related Artifacts | [US 05.07.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
 
 <br>
 <br>
