@@ -8,7 +8,7 @@ This team consists of:
 * Chengze Li (chengze2)
 
 ## Resource Documentation
-* [User Stories](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories)`
+* [User Stories](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories)
 
 ## Project Part II
 * [Requirements Specification](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases)
