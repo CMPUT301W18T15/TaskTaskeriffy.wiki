@@ -264,5 +264,54 @@
 |Extends | |
 |Related Artifacts | |
 
+<br>
+<br>
+###  View List of Bided Tasks 
 
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Requester |
+|Goal | View the list of my tasks with status bided|
+|Trigger | Task Requester click to view bided tasks list|
+|PreCondition| Task Requester click view bided task list at main page.|
+|PostCondition | System presents Task Requester’s list of bided task.|
+|Flow | 1. Task Requester click view bided task list at main page. <br> 2. System presents Task Requester’s list of bided task.|
+|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
+|Include | |	
+|Extends | |
+|Related Artifacts | US 05.04.01 <br> As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.|
+<br>
+<br>
+###  View Bids on one task
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Requester |
+|Goal | View the bids on one of task.|
+|Trigger | Task Requester click one task in my bided task list |
+|PreCondition| In my bided task list, Task Requester click one task to view all bids.|
+|PostCondition | System presents Task Requester with all bids on this task.|
+|Flow | 1. In my bided task list, Task Requester click one task to view all bids. <br> 2. System presents Task Requester with all bids on this task.|
+|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
+|Include | |	
+|Extends | |
+|Related Artifacts | US 05.05.01<br>As a task requester, I want to view the bids on one of my tasks.|
+
+
+<br>
+<br>
+###  View Assigned Tasks
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Requester |
+|Goal | view a list of my tasks with status”assigned” and its task provider username, title, status, and accepted bid |
+|Trigger | Task Requester click to view the assigned tasks in main page|
+|PreCondition| In main page, Task Requester click to view the assigned tasks.|
+|PostCondition | System presents Task Requester with a list of my tasks with status”assigned” and each task with its task provider username, title, status, and accepted bid.|
+|Flow | 1. In main page, Task Requester click to view the assigned tasks. <br> 2. System presents Task Requester with a list of my tasks with status “assigned” and each task with its task provider username, title, status, and accepted bid.|
+|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
+|Include | |	
+|Extends | |
+|Related Artifacts | US 06.02.01<br>As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.|
 
