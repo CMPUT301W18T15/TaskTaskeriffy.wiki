@@ -84,7 +84,7 @@
 |Exceptions | 1. Requester does not fill out mandatory fields or Input doesn’t meet the requirement.<br> 2. System prompts again for details. <br> 3. Requester enters details.<br> 4. System saves details or cancel and return back to main page.<br> 5. <br> 6. System will cancel and return to the main page, if Requester decide to cancel the adding.|
 |Include | |	
 |Extends | |
-|Related Artifacts | [US 01.01.01 - 01.01.03](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics) [US 09.01.01 - 09.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
+|Related Artifacts | [US 01.01.01 - 01.01.03](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics), [US 09.01.01 - 09.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
 
 <br>
 <br>
@@ -121,7 +121,7 @@
 |Exceptions | 2. System fails to load the photograph. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
 |Include | |	
 |Extends | |
-|Related Artifacts | [US 09.02.01]( [US 09.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)).|
+|Related Artifacts |[US 09.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)).|
 
 <br>
 <br>
@@ -139,7 +139,7 @@
 |Exceptions | 1. Database fails to fetch item.<br> 2. task is not displayed.|
 |Include | |	
 |Extends | |
-|Related Artifacts | [US 01.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics) [US 09.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
+|Related Artifacts | [US 01.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics), [US 09.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
 
 <br>
 <br>
@@ -178,7 +178,7 @@
 |Exceptions | 1. Task Requester cancels modification.<br> 2. System closes prompt and does not edit data. <br> 3. System fails to save new data.<br> 4. System restores previous data.|
 |Include | |	
 |Extends | |
-|Related Artifacts | [US 01.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics) [US 07.01.01 - 07.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-done) |
+|Related Artifacts | [US 01.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics), [US 07.01.01 - 07.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-done) |
 
 <br>
 <br>
@@ -321,7 +321,7 @@
 |Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
 |Include | |	
 |Extends | |
-|Related Artifacts | US 06.01.01<br>As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.|
+|Related Artifacts | [US 06.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-assigned)|
 
 
 
@@ -343,7 +343,7 @@
 |Exceptions | |
 |Include | |	
 |Extends | |
-|Related Artifacts | |
+|Related Artifacts | [US 10.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#geolocation-and-maps) |
 
 <br>
 <br>
@@ -363,7 +363,7 @@
 |Exceptions | 1. System fails to load the map. <br> 2. System notify the user and return back. 
 |Include | |	
 |Extends | |
-|Related Artifacts | US 10.01.01<br>As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.|
+|Related Artifacts | [US 10.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#geolocation-and-maps)|
 
 <br>
 <br>
@@ -382,7 +382,7 @@
 |Exceptions | 2. System fails to load the geo location on map. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
 |Include | |	
 |Extends | |
-|Related Artifacts | US 10.02.01 As a task requester or provider, I want to view any geo location for a task, on a map.|
+|Related Artifacts | [US 10.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#geolocation-and-maps)|
 
 <br>
 <br>
