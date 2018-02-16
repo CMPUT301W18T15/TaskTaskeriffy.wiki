@@ -1,3 +1,37 @@
+### User Registration
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | User |
+|Goal | Register for using TaskTaskeriffy|
+|Trigger | User would like to request/provide assistance on a task |
+|PreCondition| User has not already registered|
+|PostCondition |User is registered to use the app|
+|Flow | 1.User fills the username, password, contact information fields <br> 2. User clicks register <br> 3.  User is registered to use TaskTaskeriffy |
+|Exceptions | 1. User does not fill out mandatory field <br> 2. System is unable to save the registration |
+|Include | Login |
+|Extends | |
+|Related Artifacts | |
+
+<br>
+<br>
+### User Login
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | User |
+|Goal | Log in to use TaskTaskeriffy|
+|Trigger | User would like to access his TaskTaskeriffy account |
+|PreCondition| User has registered|
+|PostCondition |User is logged in to use the app|
+|Flow | 1.User registers <br> 2. User enters the  correct username and password to log in <br> 3.   User is logged in|
+|Exceptions | 1. User does not fill out mandatory fields <br> 2. User does not fill out correct username password combination |
+|Include | Login |
+|Extends | |
+|Related Artifacts | |
+
+<br>
+<br>
 ### Add A Picture
 
 |Category|Description|
