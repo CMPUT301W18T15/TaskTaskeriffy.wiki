@@ -121,7 +121,7 @@
 |Exceptions | 2. System fails to load the photograph. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
 |Include | |	
 |Extends | |
-|Related Artifacts | US 09.02.01<br>As a task requester or provider, I want to view any attached photograph for a task.|
+|Related Artifacts | [US 09.02.01]( [US 09.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)).|
 
 <br>
 <br>
@@ -368,6 +368,25 @@
 <br>
 <br>
 
+###  View Map
+
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Provider, Task Requester |
+|Goal | View a geo location on a map from the task detail page as a viewable detail to a task|
+|Trigger | Task Provider or Requester click Show On Map when viewing task details.|
+|PreCondition| In task detail page, Task Provider or Requester click Show On Map button.|
+|PostCondition | Task’s specified geo location displays in a new page.|
+|Flow | 1. Task Provider or Requester click Show On Map. <br> 2. System presents Task Provider or Requester geo location as a viewable detail to a task. <br> 3.User can see the geo location on a map or back to the task detail page.|
+|Exceptions | 2. System fails to load the geo location on map. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
+|Include | |	
+|Extends | |
+|Related Artifacts | US 10.02.01 As a task requester or provider, I want to view any geo location for a task, on a map.|
+
+<br>
+<br>
+
 ### Make Offline Changes
 
 |Category|Description|
@@ -391,18 +410,3 @@
 <br>
 
 
-###  View Map
-
-
-|Category|Description|
-|--------|-----------|
-|Participating Actors | Task Provider, Task Requester |
-|Goal | View a geo location on a map from the task detail page as a viewable detail to a task|
-|Trigger | Task Provider or Requester click Show On Map when viewing task details.|
-|PreCondition| In task detail page, Task Provider or Requester click Show On Map button.|
-|PostCondition | Task’s specified geo location displays in a new page.|
-|Flow | 1. Task Provider or Requester click Show On Map. <br> 2. System presents Task Provider or Requester geo location as a viewable detail to a task. <br> 3.User can see the geo location on a map or back to the task detail page.|
-|Exceptions | 2. System fails to load the geo location on map. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
-|Include | |	
-|Extends | |
-|Related Artifacts | US 10.02.01 As a task requester or provider, I want to view any geo location for a task, on a map.|
