@@ -1,19 +1,102 @@
-1. As a user, I want to be able to create my profile and register for TaskTaskeriffy  so that I may log in in the future and request/provide tasks.
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Requester |
+|Goal | To add an image to a task the Task Requester has posted |
 
-2. As a user, I want to be able to edit my contact information on my profile so that all my information is up to date and other requestors/providers may contact me to discuss the details of a task or get updates.
+Category
+Description
 
-3. As a task requestor, I want to be able to create a task and be notified of all the bids on it  so I may view them and decide which bid to accept and who to assign the task to.
+Task Requester
+Goal
+To add an image to a task the Task Requester has posted.
+Trigger
+Task Requester thinks an image would help another user to understand the task.
+PreCondition
+Task Requester would need to have have the picture related to the task ready and have a task already posted.
+PostCondition
+Picture is added to the corresponding task; both the Task Requester and the Task Provider should be able to see this image.
+Flow
+1. Task Requester indicated that they would like to add a photo.
+2. The system prompts the Task Requester to load the image into the app.
+3. The Task Requester uploads the image.
+3. The system checks that the picture is under the maximum (65536 bytes).
+4. System saves this image and attaches it to the corresponding task.
+Exceptions
+3. File size is too big.
+3.1 System prompts the Task Requester to enter a smaller picture.
+3.2 Task Requester uploads an appropriate photo.
+3.3 System saves photo and attaches it to file.
+4. Photo is not correctly stored and presents an error to the Task Requester.
+Includes
 
-4. As a task provider, I want to be able to conveniently see the tasks available for bidding and the details of those tasks so that I may be able to place a bid on them.
 
-5. As a task requestor I want to see the appropriate statuses on the tasks so that I may keep informed about any bids on my tasks or cancellations, assignments and completions.
+Extends
 
-6. As a task provider, I want to be able to easily see the tasks I have bid on and their requestor’s details as well as the current lowest bid so I may keep informed about the status of my bid.
 
-7. As a task provider, I want to be able to easily see the tasks I am assigned to so I may keep informed about the tasks I need to complete.
+Related Artifacts
 
-8. As a task requestor, I want to be able to conveniently search tasks by keywords so I may find specific tasks along with their requester’s username, title, status, lowest bid so far (if any).
 
-9. As a task provider, I want to be able to see all the tasks available for bidding within a 5 km radius of me so I may place a bid on tasks that are more convenient. 
 
-10. As a task requestor, I want to be able to add or edit a task offline as well as online with an option to add pictures so that I may keep my tasks current for the benefit of the task providers. 
+
+Searching Tasks
+
+Category
+Description
+Participating Actors
+Task Provider
+Goal
+To search the available tasks (requested or bidded) that match the keywords entered.
+Trigger
+Task Provider is looking for a specific type of task that they would like to perform.
+PreCondition
+Task Provider would need to know what kind of task they were searching for.
+PostCondition
+A list of tasks that match the keywords entered by the Task Provider would be displayed on screen.
+Flow
+1.Task Provider would click on the search bar and type keywords into it.
+2. The system would look for and return the task entries that contained these keywords.
+3. The system would display these tasks on the screen.
+4. The Task Provider may then pick a task if they wish.
+Exceptions
+2. The system may crash while searching for tasks matching the keywords.
+Includes
+
+
+Extends
+
+
+Related Artifacts
+
+
+
+Placing A Bid
+
+Category
+Description
+Participating Actors
+Task Provider
+Goal
+To place a bid on an available task of their choosing.
+Trigger
+Task Provider locates a task they would like to provide.
+PreCondition
+Task Provider should know what task they wish to provide and the task have a status of available or bidded.
+PostCondition
+The task should know be updated to reflect the new bid.
+Flow
+1.Task Provider should select a task and place their bid.
+2. The system should update the task to reflect this information.
+3. The new information should be displayed on the app.
+Exceptions
+2. The system may crash while accessing the task to update the information.
+Includes
+
+
+Extends
+
+
+Related Artifacts
+
+
+
+
