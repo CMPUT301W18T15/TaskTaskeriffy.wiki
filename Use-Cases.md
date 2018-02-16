@@ -315,3 +315,21 @@
 |Extends | |
 |Related Artifacts | US 06.02.01<br>As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.|
 
+<br>
+<br>
+###  Add Geo Map
+
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Requester |
+|Goal | a geo location on a map as a viewable detail to a task|
+|Trigger | Task Requester click add location when adding or updating task|
+|PreCondition| When adding or updating task, Task Requester click add location to specify a geolocation to a task.|
+| PostCondition | Task’s geo location has been added to the task detail.|
+|Flow | 1. Task Requester click add location. <br> 2. System presents Task Requester a map to choose where the task is.| <br> 3.User cancel or confirm adding.| <br> 4. System stores the location and return back or cancel adding and return back.|
+|Exceptions | 1. System fails to load the map. <br> 2. System notify the user and return back. 
+|Include | |	
+|Extends | |
+|Related Artifacts | US 10.01.01<br>As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.|
+
