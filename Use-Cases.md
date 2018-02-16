@@ -228,7 +228,7 @@
 |Trigger |Task Requester has been offered a satisfactory bid and would like to accept it |
 |PreCondition| 1. Task Requester has logged in <br> 2. Task Requester has created tasks <br> 3. Task Requester has at least 1 bid on the task |
 |PostCondition | The bid has been successfully accepted and the task changes status to Assigned.|
-|Flow | 1. The Task Requester clicks on a task to view all the bids made. <br> 2. The Task Requester selects the best bid and accepts this one. <br> 3. The system saves the new status of the task and removed all the other bids on this task. 4. The status of the task is changed as the bid has been accepted. |
+|Flow | 1. The Task Requester clicks on a task to view all the bids made. <br> 2. The Task Requester selects the best bid and accepts this one. <br> 3. The system saves the new status of the task and removed all the other bids on this task. <br> 4. The status of the task is changed as the bid has been accepted. |
 |Exceptions |  |
 |Include | |
 |Extends | [View List of Bidded Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#16-view-list-of-bidded-tasks) |
