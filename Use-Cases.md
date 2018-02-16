@@ -52,7 +52,7 @@
 <br>
 <br>
 
-### Make Offline
+### Make Offline Changes
 
 |Category|Description|
 |--------|-----------|
@@ -62,7 +62,7 @@
 |PreCondition| The user would need to not be connected to the internet and want to make changes to their tasks|
 |PostCondition | The changes made while offline should be saved when reconnected to the internet. |
 |Flow | 1.The user may make changes to tasks while offline. <br> 2. The system should save the changes locally while not connected to the internet. <br> 3. The changes should then be saved in the database when reconnected to the internet.. <br> |
-|Exceptions | 2. The user may input information incorrectly. <br> 2.1. The system should prompt the user to enter correct information. 2.2 The system will then save these changes locally. <br> 2b. The system may not save the information correctly. |
+|Exceptions | 2. The user may input information incorrectly. <br> 2.1. The system should prompt the user to enter correct information. <br> 2.2 The system will then save these changes locally. <br> 2b. The system may not save the information correctly. |
 |Include | |
 |Extends | |
 |Related Artifacts | |
