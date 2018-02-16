@@ -1,4 +1,4 @@
-### Post A Picture
+### Add A Picture
 
 |Category|Description|
 |--------|-----------|
