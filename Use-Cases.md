@@ -84,7 +84,7 @@
 |Exceptions | 1. Requester does not fill out mandatory fields or Input doesn’t meet the requirement.<br> 2. System prompts again for details. <br> 3. Requester enters details.<br> 4. System saves details or cancel and return back to main page.<br> 5. <br> 6. System will cancel and return to the main page, if Requester decide to cancel the adding.|
 |Include | |	
 |Extends | |
-|Related Artifacts | US 01.01.01<br>As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested. <br>US 01.01.02 (added 2018-02-14) <br>As a task requester, I want the maximum length of the task title to be at least 30 characters. <br>US 01.01.03 (added 2018-02-14) <br>As a task requester, I want the maximum length of the task description to be at least 300 characters. <br>US 09.01.01<br>As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine. <br>US 09.03.01<br>As a sys admin, I want each photograph to be under 65536 bytes in size. <br>|
+|Related Artifacts | [US 01.01.01 - 01.01.03](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics) [US 09.01.01 - 09.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
 
 <br>
 <br>
@@ -139,7 +139,7 @@
 |Exceptions | 1. Database fails to fetch item.<br> 2. task is not displayed.|
 |Include | |	
 |Extends | |
-|Related Artifacts | US 01.02.01.<br> As a task requester, I want to view a list of my tasks, with their titles and statuses.<br>US 09.02.01.<br>As a task requester or provider, I want to view any attached photograph for a task.|
+|Related Artifacts | [US 01.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics) [US 09.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
 
 <br>
 <br>
@@ -158,7 +158,7 @@
 |Exceptions | 1. System fails to delete task<br> 2. Task Requester is notified. |
 |Include | |	
 |Extends | |
-|Related Artifacts |US 01.04.01.<br> As a task requester, I want to delete a task of mine|
+|Related Artifacts | [US 01.04.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics)|
 
 <br>
 <br>
@@ -178,7 +178,7 @@
 |Exceptions | 1. Task Requester cancels modification.<br> 2. System closes prompt and does not edit data. <br> 3. System fails to save new data.<br> 4. System restores previous data.|
 |Include | |	
 |Extends | |
-|Related Artifacts | US 01.03.01<br> As a task requester, I want to edit the details for any one of my tasks.<br> US 07.01.01<br> As a task requester, I want to set a task with status: assigned to have status: done, when it is completed. <br> US 07.02.01<br> As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.|
+|Related Artifacts | [US 01.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics) [US 07.01.01 - 07.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-done) |
 
 <br>
 <br>
@@ -268,7 +268,7 @@
 |Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
 |Include | |	
 |Extends | |
-|Related Artifacts | US 05.04.01 <br> As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.|
+|Related Artifacts | [US 05.04.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
 <br>
 <br>
 
@@ -285,7 +285,7 @@
 |Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
 |Include | |	
 |Extends | |
-|Related Artifacts | US 05.05.01<br>As a task requester, I want to view the bids on one of my tasks.|
+|Related Artifacts | [US 05.05.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
 
 
 <br>
@@ -304,7 +304,7 @@
 |Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
 |Include | |	
 |Extends | |
-|Related Artifacts | US 06.02.01<br>As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.|
+|Related Artifacts | [US 06.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-assigned)|
 
 
 
