@@ -266,6 +266,7 @@
 
 <br>
 <br>
+
 ###  View List of Bided Tasks 
 
 |Category|Description|
@@ -282,6 +283,7 @@
 |Related Artifacts | US 05.04.01 <br> As a task requester, I want to view a list of my tasks with status bidded, each having one or more bids.|
 <br>
 <br>
+
 ###  View Bids on one task
 
 |Category|Description|
@@ -300,6 +302,7 @@
 
 <br>
 <br>
+
 ###  View Assigned Tasks
 
 |Category|Description|
@@ -315,8 +318,31 @@
 |Extends | |
 |Related Artifacts | US 06.02.01<br>As a task requester, I want to view a list of my tasks with status: assigned, each task with its task provider username, title, status, and accepted bid.|
 
+
+
+###  View myAssigned Tasks
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Provider |
+|Goal | View a list of tasks that assigned to me and each task’s requester’s username, title, status, and my accepted bid |
+|Trigger | Task Provider click to view the assigned tasks in main page|
+|PreCondition| In main page, Task Provider click to view the assigned tasks.|
+|PostCondition | System presents Task Provider with a list of tasks assigned to me and each task with its Task Provider’s username, title, status, and my accepted bid.|
+|Flow | 1. In main page, Task Provider click to view the assigned tasks. <br> 2. System presents Task Provider with a list of tasks assigned to me and each task with its Task Provider’s username, title, status, and my accepted bid.|
+|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
+|Include | |	
+|Extends | |
+|Related Artifacts | US 06.01.01<br>As a task provider, I want to view a list of tasks I am assigned, each task with its task requester username, title, status, and my accepted bid.|
+
+
+
+
+
 <br>
 <br>
+
+
 ###  Add Geo Map
 
 
