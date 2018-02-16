@@ -66,3 +66,27 @@
 |Include | |
 |Extends | |
 |Related Artifacts | |
+
+### Add task
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Provider |
+|Goal | Add a new task to the task list. |
+|Trigger | Task requester has a task need to be done. |
+|PreCondition| Task requester knows title, brief description and initial status for the task.|
+|PostCondition | Task is added to an my task list.|
+|Flow | 1.Task Requester indicates that wanting to add a task. <br> 2. System prompts for Title, Description, and initial status for the task, with option of attaching photos. <br> 3. Requester will enter details of the task.<br> 4. Requester will decide to cancel adding or save it.<br> 5. System will save details and add item to task list, if Requester decide to save. <br> 6. System will cancel and return to the main page, if Requester decide to cancel the adding.|
+|Exceptions | 1. Requester does not fill out mandatory fields or Input doesn’t meet the requirement.<br> 2. System prompts again for details. <br> 3. Requester enters details.<br> 4. System saves details or cancel and return back to main page.<br> 5. <br> 6. System will cancel and return to the main page, if Requester decide to cancel the adding.|
+|Include | |	
+|Extends | |
+|Related Artifacts | US 01.01.01<br>
+As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested. <br>
+US 01.01.02 (added 2018-02-14) <br>
+As a task requester, I want the maximum length of the task title to be at least 30 characters. <br>
+US 01.01.03 (added 2018-02-14) <br>
+As a task requester, I want the maximum length of the task description to be at least 300 characters. <br>
+US 09.01.01<br>
+As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine. <br>
+US 09.03.01<br>
+As a sys admin, I want each photograph to be under 65536 bytes in size. <br>|
