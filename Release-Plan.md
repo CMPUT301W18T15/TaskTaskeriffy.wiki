@@ -5,8 +5,7 @@ _Coming out on 19 March 2018 at 4:00 PM (Part 4)_
 | Use Case | Related User Stories | Dependent Use Cases |
 |----------|----------------------|----------------------|
 | 1. User Registration | [US 03.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) | 3, 4 |
-| 2. User Login | [US 03.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) | 
- |
+| 2. User Login | [US 03.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) ||
 | 3. Update Profile | [US 03.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) |  |
 | 4. View Contact Information| [US 03.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) |  |
 | 5. Add task | [US 01.01.01 - 01.01.03](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics), [US 09.01.01 - 09.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)  | 8, 9, 10, 17, 20 |
