@@ -222,4 +222,21 @@
 |Related Artifacts | US 01.03.01<br> As a task requester, I want to edit the details for any one of my tasks.<br> US 07.01.01<br> As a task requester, I want to set a task with status: assigned to have status: done, when it is completed. <br> US 07.02.01<br> As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.|
 
 
+### Update task.
+
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Provider |
+|Goal | To have a convenient map view to look at all the tasks with status “bidded” or “requested” within 5km of my current location|
+|Trigger | Task provider wants to find tasks in his/her area which are geographically convenient and on which he may place a bid.|
+|PreCondition| 1. Task Requestor has logged in <br> 2. There is at least 1 task that has the status ”bidded” or “requested” within 5 km of the task provider’s location|
+|PostCondition | Task Requestor is able to see the tasks within 5 km of his location|
+|Flow | 1. Task Requestor registers or logs in <br> 2. Task Requestor goes to map view <br> 3. Task Requestor is able to look at all the bidded and requested tasks within 5 km of his current location |
+|Exceptions | |
+|Include | |	
+|Extends | |
+|Related Artifacts | |
+
+
 
