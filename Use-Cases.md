@@ -81,3 +81,20 @@
 |Include | |	
 |Extends | |
 |Related Artifacts | US 01.01.01<br>As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested. <br>US 01.01.02 (added 2018-02-14) <br>As a task requester, I want the maximum length of the task title to be at least 30 characters. <br>US 01.01.03 (added 2018-02-14) <br>As a task requester, I want the maximum length of the task description to be at least 300 characters. <br>US 09.01.01<br>As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine. <br>US 09.03.01<br>As a sys admin, I want each photograph to be under 65536 bytes in size. <br>|
+
+### Delete task
+
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Provider |
+|Goal | Remove task from task list.|
+|Trigger | Task Requester chooses delete the task. |
+|PreCondition| Task Requester has a task and is viewing the task.|
+|PostCondition | On success, task is removed.
+|Flow | 1. Task Requester chooses delete option . <br> 2. System asks Task Requester to confirm. <br> 3. Task Requester confirms or cancels .<br> 4. System deletes task.|
+|Exceptions | 1. System fails to delete task<br> 2. Task Requester is notified. |
+|Include | |	
+|Extends | |
+|US 01.04.01.<br>
+As a task requester, I want to delete a task of mine|
