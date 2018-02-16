@@ -33,6 +33,22 @@
 
 <br>
 <br>
+### View Profile
+
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | User |
+|Goal | View profile of other users|
+|Trigger | user click a user to view profile|
+|PreCondition| Owner knows the user name or has the user added.|
+|PostCondition | System presents user the profile.|
+|Flow | 1. user searches user by name or click a selected user’s name. <br> 2. System displays profile showing the selected user’s info.|
+|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
+|Include | |	
+|Extends | |
+|Related Artifacts | US 03.03.01<br>As a user, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.|
+
 
 ### Update Profile
 
@@ -224,8 +240,7 @@
 |PreCondition| Task Requester has at least one task.|
 |PostCondition | task description and details are updated.|
 |Flow | 1. Task Requester click an task to view and choose edit option . <br> 2. System prompts Task Requester to edit existing information. <br> 3. Task Requester enter new information .<br> 4. Task Requester choose to save the new data..<br> 5. System updates and displays new info. <br> |
-|Exceptions | 1. Task Requester cancels modification
-.<br> 2. System closes prompt and does not edit data. <br> 3. System fails to save new data.<br> 4. System restores previous data.|
+|Exceptions | 1. Task Requester cancels modification.<br> 2. System closes prompt and does not edit data. <br> 3. System fails to save new data.<br> 4. System restores previous data.|
 |Include | |	
 |Extends | |
 |Related Artifacts | US 01.03.01<br> As a task requester, I want to edit the details for any one of my tasks.<br> US 07.01.01<br> As a task requester, I want to set a task with status: assigned to have status: done, when it is completed. <br> US 07.02.01<br> As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.|
