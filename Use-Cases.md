@@ -97,3 +97,20 @@
 |Include | |	
 |Extends | |
 |Related Artifacts |US 01.04.01.<br> As a task requester, I want to delete a task of mine|
+
+### View task
+
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Provider |
+|Goal | Task Requester is able to see the detailed attributes of a task in their task list.|
+|Trigger |Task Requester click to see details of task in their list. |
+|PreCondition| Task Requester holds a task in their list and is aware of which task they would like to view.|
+|PostCondition | System displays attributes of task.|
+|Flow | 1. Task Requester click task from task list . <br> 2. System pull information from database. <br> 3. System displays detail about the task.<br> |
+|Exceptions | 1. Database fails to fetch item.<br> 2. task is not displayed.|
+|Include | |	
+|Extends | |
+|Related Artifacts | US 01.02.01.<br> As a task requester, I want to view a list of my tasks, with their titles and statuses.<br>US 09.02.01.<br>As a task requester or provider, I want to view any attached photograph for a task.|
+
