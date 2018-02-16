@@ -36,3 +36,4 @@ _Coming out on 9 April 2018 at 4:00 PM (Part 5)_
 | 21. Add Geo Map | [US 10.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#geolocation-and-maps) |  |
 | 22. View Map | [US 10.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#geolocation-and-maps) |  |
 | 23. Making Offline Changes | [US 08.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#offline-behavior) |  |
+| 24. WOW Factor - In-App Messaging & Calling | ["Wow" Factor](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#wow-factor) | | 
