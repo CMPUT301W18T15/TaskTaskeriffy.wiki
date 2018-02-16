@@ -34,23 +34,6 @@
 <br>
 <br>
 
-### View Contact Information
-
-
-|Category|Description|
-|--------|-----------|
-|Participating Actors | User |
-|Goal | Click on username and view the corresponding contact information |
-|Trigger | Click on username displayed in app |
-|PreCondition| Owner is in the app and would has a username visible to them |
-|PostCondition | The user can see the corresponding contact information |
-|Flow | 1. The user can see a username on screen and clicks it. <br> 2. The system processes the request and retrieves corresponding contact information. <br> 3. The user can know see the contact information on their screen. <br> |
-|Exceptions | 2. System fails to retrieve data. <br> |
-|Include | |	
-|Extends | |
-|Related Artifacts | [US 03.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile)|
-
-
 ### Update Profile
 
 |Category|Description|
@@ -69,7 +52,44 @@
 <br>
 <br>
 
-### Add A Picture
+### View Contact Information
+
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | User |
+|Goal | Click on username and view the corresponding contact information |
+|Trigger | Click on username displayed in app |
+|PreCondition| Owner is in the app and would has a username visible to them |
+|PostCondition | The user can see the corresponding contact information |
+|Flow | 1. The user can see a username on screen and clicks it. <br> 2. The system processes the request and retrieves corresponding contact information. <br> 3. The user can know see the contact information on their screen. <br> |
+|Exceptions | 2. System fails to retrieve data. <br> |
+|Include | |	
+|Extends | |
+|Related Artifacts | [US 03.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile)|
+
+<br>
+<br>
+
+### Add Task
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Provider |
+|Goal | Add a new task to the task list. |
+|Trigger | Task requester has a task need to be done. |
+|PreCondition| Task requester knows title, brief description and initial status for the task.|
+|PostCondition | Task is added to their task list.|
+|Flow | 1.Task Requester indicates that they want to add a task. <br> 2. System prompts for Title, Description, and initial status for the task, with option of attaching photos. <br> 3. Requester will enter details of the task.<br> 4. Requester will decide to cancel adding or save it.<br> 5. System will save details and add item to task list, if Requester decide to save. <br> 6. System will cancel and return to the main page, if Requester decide to cancel the adding.|
+|Exceptions | 1. Requester does not fill out mandatory fields or Input doesn’t meet the requirement.<br> 2. System prompts again for details. <br> 3. Requester enters details.<br> 4. System saves details or cancel and return back to main page.<br> 5. <br> 6. System will cancel and return to the main page, if Requester decide to cancel the adding.|
+|Include | |	
+|Extends | |
+|Related Artifacts | US 01.01.01<br>As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested. <br>US 01.01.02 (added 2018-02-14) <br>As a task requester, I want the maximum length of the task title to be at least 30 characters. <br>US 01.01.03 (added 2018-02-14) <br>As a task requester, I want the maximum length of the task description to be at least 300 characters. <br>US 09.01.01<br>As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine. <br>US 09.03.01<br>As a sys admin, I want each photograph to be under 65536 bytes in size. <br>|
+
+<br>
+<br>
+
+### Add A Photo
 
 |Category|Description|
 |--------|-----------|
@@ -83,6 +103,82 @@
 |Include | |
 |Extends | |
 |Related Artifacts | [US 09.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs) |
+
+<br>
+<br>
+
+###  View Photo
+
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Provider, Task Requester |
+|Goal | View a photograph from the task detail page as a viewable detail to a task|
+|Trigger | Task Provider or Requester click See Picture when viewing task details|
+|PreCondition| In task detail page, Task Provider or Requester click see picture button.|
+|PostCondition | Task’s attached photograph displays in a new page.|
+|Flow | 1. Task Provider or Requester click See Picture. <br> 2. System presents Task Provider or Requester a image as a viewable detail to a task. <br> 3.User can see the photograph or back to the detail page.|
+|Exceptions | 2. System fails to load the photograph. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
+|Include | |	
+|Extends | |
+|Related Artifacts | US 09.02.01<br>As a task requester or provider, I want to view any attached photograph for a task.|
+
+<br>
+<br>
+
+### View task
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Provider |
+|Goal | Task Requester is able to see the detailed attributes of a task in their task list.|
+|Trigger |Task Requester click to see details of task in their list. |
+|PreCondition| Task Requester holds a task in their list and is aware of which task they would like to view.|
+|PostCondition | System displays attributes of task.|
+|Flow | 1. Task Requester click task from task list . <br> 2. System pull information from database. <br> 3. System displays detail about the task.<br> |
+|Exceptions | 1. Database fails to fetch item.<br> 2. task is not displayed.|
+|Include | |	
+|Extends | |
+|Related Artifacts | US 01.02.01.<br> As a task requester, I want to view a list of my tasks, with their titles and statuses.<br>US 09.02.01.<br>As a task requester or provider, I want to view any attached photograph for a task.|
+
+<br>
+<br>
+
+### Delete task
+
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Provider |
+|Goal | Remove task from task list.|
+|Trigger | Task Requester chooses delete the task. |
+|PreCondition| Task Requester has a task and is viewing the task.|
+|PostCondition | On success, task is removed.
+|Flow | 1. Task Requester chooses delete option . <br> 2. System asks Task Requester to confirm. <br> 3. Task Requester confirms or cancels .<br> 4. System deletes task.|
+|Exceptions | 1. System fails to delete task<br> 2. Task Requester is notified. |
+|Include | |	
+|Extends | |
+|Related Artifacts |US 01.04.01.<br> As a task requester, I want to delete a task of mine|
+
+<br>
+<br>
+
+
+### Update task
+
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Provider |
+|Goal | Change details about inventory task.|
+|Trigger | Task Requester wants to edit task information or change task status.|
+|PreCondition| Task Requester has at least one task.|
+|PostCondition | task description and details are updated.|
+|Flow | 1. Task Requester click an task to view and choose edit option . <br> 2. System prompts Task Requester to edit existing information. <br> 3. Task Requester enter new information .<br> 4. Task Requester choose to save the new data..<br> 5. System updates and displays new info. <br> |
+|Exceptions | 1. Task Requester cancels modification.<br> 2. System closes prompt and does not edit data. <br> 3. System fails to save new data.<br> 4. System restores previous data.|
+|Include | |	
+|Extends | |
+|Related Artifacts | US 01.03.01<br> As a task requester, I want to edit the details for any one of my tasks.<br> US 07.01.01<br> As a task requester, I want to set a task with status: assigned to have status: done, when it is completed. <br> US 07.02.01<br> As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.|
 
 <br>
 <br>
@@ -159,115 +255,7 @@
 <br>
 <br>
 
-### Make Offline Changes
-
-|Category|Description|
-|--------|-----------|
-|Participating Actors | Task Provider, Task Requester |
-|Goal | To add, edit, delete or bid on tasks while not connect to the internet and have those changes be saved when the User reconnects to the network. |
-|Trigger | The User would like to edit, create, delete or bid on tasks while not connected to the internet|
-|PreCondition| The user would need to not be connected to the internet and want to make changes to their tasks|
-|PostCondition | The changes made while offline should be saved when reconnected to the internet. |
-|Flow | 1.The user may make changes to tasks while offline. <br> 2. The system should save the changes locally while not connected to the internet. <br> 3. The changes should then be saved in the database when reconnected to the internet.. <br> |
-|Exceptions | 2. The user may input information incorrectly. <br> 2.1. The system should prompt the user to enter correct information. <br> 2.2 The system will then save these changes locally. <br> 2b. The system may not save the information correctly. |
-|Include | |
-|Extends | |
-|Related Artifacts | |
-
-### Add task
-
-|Category|Description|
-|--------|-----------|
-|Participating Actors | Task Provider |
-|Goal | Add a new task to the task list. |
-|Trigger | Task requester has a task need to be done. |
-|PreCondition| Task requester knows title, brief description and initial status for the task.|
-|PostCondition | Task is added to an my task list.|
-|Flow | 1.Task Requester indicates that wanting to add a task. <br> 2. System prompts for Title, Description, and initial status for the task, with option of attaching photos. <br> 3. Requester will enter details of the task.<br> 4. Requester will decide to cancel adding or save it.<br> 5. System will save details and add item to task list, if Requester decide to save. <br> 6. System will cancel and return to the main page, if Requester decide to cancel the adding.|
-|Exceptions | 1. Requester does not fill out mandatory fields or Input doesn’t meet the requirement.<br> 2. System prompts again for details. <br> 3. Requester enters details.<br> 4. System saves details or cancel and return back to main page.<br> 5. <br> 6. System will cancel and return to the main page, if Requester decide to cancel the adding.|
-|Include | |	
-|Extends | |
-|Related Artifacts | US 01.01.01<br>As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested. <br>US 01.01.02 (added 2018-02-14) <br>As a task requester, I want the maximum length of the task title to be at least 30 characters. <br>US 01.01.03 (added 2018-02-14) <br>As a task requester, I want the maximum length of the task description to be at least 300 characters. <br>US 09.01.01<br>As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine. <br>US 09.03.01<br>As a sys admin, I want each photograph to be under 65536 bytes in size. <br>|
-
-<br>
-<br>
-
-### Delete task
-
-
-|Category|Description|
-|--------|-----------|
-|Participating Actors | Task Provider |
-|Goal | Remove task from task list.|
-|Trigger | Task Requester chooses delete the task. |
-|PreCondition| Task Requester has a task and is viewing the task.|
-|PostCondition | On success, task is removed.
-|Flow | 1. Task Requester chooses delete option . <br> 2. System asks Task Requester to confirm. <br> 3. Task Requester confirms or cancels .<br> 4. System deletes task.|
-|Exceptions | 1. System fails to delete task<br> 2. Task Requester is notified. |
-|Include | |	
-|Extends | |
-|Related Artifacts |US 01.04.01.<br> As a task requester, I want to delete a task of mine|
-
-<br>
-<br>
-
-### View task
-
-
-|Category|Description|
-|--------|-----------|
-|Participating Actors | Task Provider |
-|Goal | Task Requester is able to see the detailed attributes of a task in their task list.|
-|Trigger |Task Requester click to see details of task in their list. |
-|PreCondition| Task Requester holds a task in their list and is aware of which task they would like to view.|
-|PostCondition | System displays attributes of task.|
-|Flow | 1. Task Requester click task from task list . <br> 2. System pull information from database. <br> 3. System displays detail about the task.<br> |
-|Exceptions | 1. Database fails to fetch item.<br> 2. task is not displayed.|
-|Include | |	
-|Extends | |
-|Related Artifacts | US 01.02.01.<br> As a task requester, I want to view a list of my tasks, with their titles and statuses.<br>US 09.02.01.<br>As a task requester or provider, I want to view any attached photograph for a task.|
-
-<br>
-<br>
-
-### Update task
-
-
-|Category|Description|
-|--------|-----------|
-|Participating Actors | Task Provider |
-|Goal | Change details about inventory task.|
-|Trigger | Task Requester wants to edit task information or change task status.|
-|PreCondition| Task Requester has at least one task.|
-|PostCondition | task description and details are updated.|
-|Flow | 1. Task Requester click an task to view and choose edit option . <br> 2. System prompts Task Requester to edit existing information. <br> 3. Task Requester enter new information .<br> 4. Task Requester choose to save the new data..<br> 5. System updates and displays new info. <br> |
-|Exceptions | 1. Task Requester cancels modification.<br> 2. System closes prompt and does not edit data. <br> 3. System fails to save new data.<br> 4. System restores previous data.|
-|Include | |	
-|Extends | |
-|Related Artifacts | US 01.03.01<br> As a task requester, I want to edit the details for any one of my tasks.<br> US 07.01.01<br> As a task requester, I want to set a task with status: assigned to have status: done, when it is completed. <br> US 07.02.01<br> As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.|
-
-<br>
-<br>
-
-### View Tasks Within 5 km
-
-|Category|Description|
-|--------|-----------|
-|Participating Actors | Task Provider |
-|Goal | To have a convenient map view to look at all the tasks with status “bidded” or “requested” within 5km of my current location|
-|Trigger | Task provider wants to find tasks in his/her area which are geographically convenient and on which he may place a bid.|
-|PreCondition| 1. Task Requestor has logged in <br> 2. There is at least 1 task that has the status ”bidded” or “requested” within 5 km of the task provider’s location|
-|PostCondition | Task Requestor is able to see the tasks within 5 km of his location|
-|Flow | 1. Task Requestor registers or logs in <br> 2. Task Requestor goes to map view <br> 3. Task Requestor is able to look at all the bidded and requested tasks within 5 km of his current location |
-|Exceptions | |
-|Include | |	
-|Extends | |
-|Related Artifacts | |
-
-<br>
-<br>
-
-###  View List of Bided Tasks 
+###  View List of Bidded Tasks 
 
 |Category|Description|
 |--------|-----------|
@@ -342,6 +330,24 @@
 <br>
 <br>
 
+### View Tasks Within 5 KM
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Provider |
+|Goal | To have a convenient map view to look at all the tasks with status “bidded” or “requested” within 5km of my current location|
+|Trigger | Task provider wants to find tasks in his/her area which are geographically convenient and on which he may place a bid.|
+|PreCondition| 1. Task Requestor has logged in <br> 2. There is at least 1 task that has the status ”bidded” or “requested” within 5 km of the task provider’s location|
+|PostCondition | Task Requestor is able to see the tasks within 5 km of his location|
+|Flow | 1. Task Requestor registers or logs in <br> 2. Task Requestor goes to map view <br> 3. Task Requestor is able to look at all the bidded and requested tasks within 5 km of his current location |
+|Exceptions | |
+|Include | |	
+|Extends | |
+|Related Artifacts | |
+
+<br>
+<br>
+
 
 ###  Add Geo Map
 
@@ -359,27 +365,20 @@
 |Extends | |
 |Related Artifacts | US 10.01.01<br>As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.|
 
-
-
-
-
-
 <br>
 <br>
 
-
-###  View Photo
-
+### Make Offline Changes
 
 |Category|Description|
 |--------|-----------|
 |Participating Actors | Task Provider, Task Requester |
-|Goal | View a photograph from the task detail page as a viewable detail to a task|
-|Trigger | Task Provider or Requester click See Picture when viewing task details|
-|PreCondition| In task detail page, Task Provider or Requester click see picture button.|
-|PostCondition | Task’s attached photograph displays in a new page.|
-|Flow | 1. Task Provider or Requester click See Picture. <br> 2. System presents Task Provider or Requester a image as a viewable detail to a task. <br> 3.User can see the photograph or back to the detail page.|
-|Exceptions | 2. System fails to load the photograph. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
-|Include | |	
+|Goal | To add, edit, delete or bid on tasks while not connect to the internet and have those changes be saved when the User reconnects to the network. |
+|Trigger | The User would like to edit, create, delete or bid on tasks while not connected to the internet|
+|PreCondition| The user would need to not be connected to the internet and want to make changes to their tasks|
+|PostCondition | The changes made while offline should be saved when reconnected to the internet. |
+|Flow | 1.The user may make changes to tasks while offline. <br> 2. The system should save the changes locally while not connected to the internet. <br> 3. The changes should then be saved in the database when reconnected to the internet.. <br> |
+|Exceptions | 2. The user may input information incorrectly. <br> 2.1. The system should prompt the user to enter correct information. <br> 2.2 The system will then save these changes locally. <br> 2b. The system may not save the information correctly. |
+|Include | |
 |Extends | |
-|Related Artifacts | US 09.02.01<br>As a task requester or provider, I want to view any attached photograph for a task.|
+|Related Artifacts | [US 08.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#offline-behavior) |
