@@ -212,8 +212,8 @@
 |PostCondition | The task should know be updated to reflect the new bid.|
 |Flow | 1.Task Provider should select a task and place their bid. <br> 2. The system should update the task to reflect this information. <br> 3. The new information should be displayed on the app. <br> |
 |Exceptions | 2. The system may crash while searching for tasks matching the keywords. |
-|Include | |
-|Extends | |
+|Include | N/A |
+|Extends | [View List of Bidded Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#16-view-list-of-bidded-tasks) |
 |Related Artifacts | [US 05.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
 
 <br>
@@ -231,7 +231,7 @@
 |Flow | 1. The Task Requester clicks on a task to view all the bids made. <br> 2. The Task Requester selects the best bid and accepts this one. <br> 3. The system saves the new status of the task and removed all the other bids on this task. 4. The status of the task is changed as the bid has been accepted. |
 |Exceptions |  |
 |Include | |
-|Extends | |
+|Extends | [View List of Bidded Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#16-view-list-of-bidded-tasks) |
 |Related Artifacts | [US 05.06.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
 
 <br>
@@ -248,8 +248,8 @@
 |PostCondition | Task Requester has successfully rejected the bid |
 |Flow | 1. Task Requester registers or logs in/ <br> 2. Task Requester goes to main page to see their tasks <br> 3. Task Requester clicks on the task to go to the view page <br> 4. Task Requester can see all the bids <br> 5. Task Requester rejects a bid <br> 6. The bid is successfully rejected |
 |Exceptions |  |
-|Include | |
-|Extends | |
+|Include | N/A |
+|Extends | [View List of Bidded Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#16-view-list-of-bidded-tasks) |
 |Related Artifacts | [US 05.07.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
 
 <br>
@@ -283,8 +283,8 @@
 |PostCondition | System presents Task Requester’s list of bided task.|
 |Flow | 1. Task Requester click view bided task list at main page. <br> 2. System presents Task Requester’s list of bided task.|
 |Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
-|Include | |	
-|Extends | |
+|Include | N/A |	
+|Extends | [View List of All Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#15-view-list-of-all-tasks) |
 |Related Artifacts | [US 05.04.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
 <br>
 <br>
@@ -300,8 +300,8 @@
 |PostCondition | System presents Task Requester with all bids on this task.|
 |Flow | 1. In my bided task list, Task Requester click one task to view all bids. <br> 2. System presents Task Requester with all bids on this task.|
 |Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
-|Include | |	
-|Extends | |
+|Include | N/A |	
+|Extends | [View Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#8-view-task) |
 |Related Artifacts | [US 05.05.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
 
 
@@ -319,8 +319,8 @@
 |PostCondition | System presents Task Requester with a list of my tasks with status”assigned” and each task with its task provider username, title, status, and accepted bid.|
 |Flow | 1. In main page, Task Requester click to view the assigned tasks. <br> 2. System presents Task Requester with a list of my tasks with status “assigned” and each task with its task provider username, title, status, and accepted bid.|
 |Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
-|Include | |	
-|Extends | |
+|Include | N/A |	
+|Extends | N/A |
 |Related Artifacts | [US 06.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-assigned)|
 
 
@@ -336,8 +336,8 @@
 |PostCondition | System presents Task Provider with a list of tasks assigned to me and each task with its Task Provider’s username, title, status, and my accepted bid.|
 |Flow | 1. In main page, Task Provider click to view the assigned tasks. <br> 2. System presents Task Provider with a list of tasks assigned to me and each task with its Task Provider’s username, title, status, and my accepted bid.|
 |Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.|
-|Include |  |	
-|Extends | |
+|Include | N/A |	
+|Extends | N/A |
 |Related Artifacts | [US 06.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-assigned)|
 
 
@@ -356,10 +356,10 @@
 |Trigger | Task provider wants to find tasks in his/her area which are geographically convenient and on which he may place a bid.|
 |PreCondition| 1. Task Requestor has logged in <br> 2. There is at least 1 task that has the status ”bidded” or “requested” within 5 km of the task provider’s location|
 |PostCondition | Task Requestor is able to see the tasks within 5 km of his location|
-|Flow | 1. Task Requester registers or logs in. <br> 2. Task Requester goes to map view. <br> 3. Task Requester is able to look at all the bidded and requested tasks within 5 km of his current location. |
-|Exceptions |  |
-|Include | |	
-|Extends | |
+|Flow | 1. Task Requester requests to view available tasks with 5 km. <br> 2. System returns a map view of all the tasks within 5 km. <br> 3. Task Requester is able to look at all the bidded and requested tasks within 5 km of his current location. |
+|Exceptions | 2. System may be unable to retrieve map view.  |
+|Include | N/A |	
+|Extends | [View All Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#15-view-list-of-all-tasks) |
 |Related Artifacts | [US 10.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#geolocation-and-maps) |
 
 <br>
