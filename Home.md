@@ -3,7 +3,7 @@ Welcome to the TaskTaskeriffy wiki!
 This team consists of:
 * Manuela Key Marichales (mkeymari)
 * .Riya (riya1)
-* Wenchen Zhang (wenchen)
+* Harry Wenchen Zhang (wenchen)
 * Kevin Hee Soo Park (heesoo)
 * Chengze Li (chengze2)
 
