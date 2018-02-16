@@ -172,6 +172,9 @@
 |Extends | |
 |Related Artifacts | US 01.01.01<br>As a task requester, I want to add a task to my tasks, each denoted with a title, brief description, and initial status: requested. <br>US 01.01.02 (added 2018-02-14) <br>As a task requester, I want the maximum length of the task title to be at least 30 characters. <br>US 01.01.03 (added 2018-02-14) <br>As a task requester, I want the maximum length of the task description to be at least 300 characters. <br>US 09.01.01<br>As a task requester, I want to optionally attach one or more photographs as further viewable details to a task of mine. <br>US 09.03.01<br>As a sys admin, I want each photograph to be under 65536 bytes in size. <br>|
 
+<br>
+<br>
+
 ### Delete task
 
 
@@ -187,6 +190,9 @@
 |Include | |	
 |Extends | |
 |Related Artifacts |US 01.04.01.<br> As a task requester, I want to delete a task of mine|
+
+<br>
+<br>
 
 ### View task
 
@@ -204,7 +210,10 @@
 |Extends | |
 |Related Artifacts | US 01.02.01.<br> As a task requester, I want to view a list of my tasks, with their titles and statuses.<br>US 09.02.01.<br>As a task requester or provider, I want to view any attached photograph for a task.|
 
-### Update task.
+<br>
+<br>
+
+### Update task
 
 
 |Category|Description|
@@ -221,9 +230,10 @@
 |Extends | |
 |Related Artifacts | US 01.03.01<br> As a task requester, I want to edit the details for any one of my tasks.<br> US 07.01.01<br> As a task requester, I want to set a task with status: assigned to have status: done, when it is completed. <br> US 07.02.01<br> As a task requester, I want to set a task with status: assigned to have status: requested, when it is not completed.|
 
+<br>
+<br>
 
-### Update task.
-
+### View Tasks Within 5 km
 
 |Category|Description|
 |--------|-----------|
