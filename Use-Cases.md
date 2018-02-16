@@ -323,7 +323,7 @@
 |Category|Description|
 |--------|-----------|
 |Participating Actors | Task Requester |
-|Goal | a geo location on a map as a viewable detail to a task|
+|Goal | Add a geo location on a map as a viewable detail to a task|
 |Trigger | Task Requester click add location when adding or updating task|
 |PreCondition| When adding or updating task, Task Requester click add location to specify a geolocation to a task.|
 | PostCondition | Task’s geo location has been added to the task detail.|
