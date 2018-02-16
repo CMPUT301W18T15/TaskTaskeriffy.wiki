@@ -335,8 +335,8 @@
 |PreCondition| In main page, Task Provider click to view the assigned tasks.|
 |PostCondition | System presents Task Provider with a list of tasks assigned to me and each task with its Task Provider’s username, title, status, and my accepted bid.|
 |Flow | 1. In main page, Task Provider click to view the assigned tasks. <br> 2. System presents Task Provider with a list of tasks assigned to me and each task with its Task Provider’s username, title, status, and my accepted bid.|
-|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
-|Include | |	
+|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.|
+|Include |  |	
 |Extends | |
 |Related Artifacts | [US 06.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-assigned)|
 
@@ -352,12 +352,12 @@
 |Category|Description|
 |--------|-----------|
 |Participating Actors | Task Provider |
-|Goal | To have a convenient map view to look at all the tasks with status “bidded” or “requested” within 5km of my current location|
+|Goal | To have a convenient map view to look at all the tasks with status “bidded” or “requested” within 5km of my current location |
 |Trigger | Task provider wants to find tasks in his/her area which are geographically convenient and on which he may place a bid.|
 |PreCondition| 1. Task Requestor has logged in <br> 2. There is at least 1 task that has the status ”bidded” or “requested” within 5 km of the task provider’s location|
 |PostCondition | Task Requestor is able to see the tasks within 5 km of his location|
-|Flow | 1. Task Requestor registers or logs in <br> 2. Task Requestor goes to map view <br> 3. Task Requestor is able to look at all the bidded and requested tasks within 5 km of his current location |
-|Exceptions | |
+|Flow | 1. Task Requester registers or logs in. <br> 2. Task Requester goes to map view. <br> 3. Task Requester is able to look at all the bidded and requested tasks within 5 km of his current location. |
+|Exceptions |  |
 |Include | |	
 |Extends | |
 |Related Artifacts | [US 10.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#geolocation-and-maps) |
@@ -372,14 +372,14 @@
 |Category|Description|
 |--------|-----------|
 |Participating Actors | Task Requester |
-|Goal | Add a geo location on a map as a viewable detail to a task|
+|Goal | Add a geo location on a map as a viewable detail to a task |
 |Trigger | Task Requester click add location when adding or updating task|
 |PreCondition| When adding or updating task, Task Requester click add location to specify a geolocation to a task.|
 | PostCondition | Task’s geo location has been added to the task detail.|
 |Flow | 1. Task Requester click add location. <br> 2. System presents Task Requester a map to choose where the task is.| <br> 3.User cancel or confirm adding.| <br> 4. System stores the location and return back or cancel adding and return back.|
 |Exceptions | 1. System fails to load the map. <br> 2. System notify the user and return back. 
-|Include | |	
-|Extends | |
+|Include | N/A |	
+|Extends | [Update Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#10-update-task) |
 |Related Artifacts | [US 10.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#geolocation-and-maps)|
 
 <br>
@@ -397,8 +397,8 @@
 |PostCondition | Task’s specified geo location displays in a new page.|
 |Flow | 1. Task Provider or Requester click Show On Map. <br> 2. System presents Task Provider or Requester geo location as a viewable detail to a task. <br> 3.User can see the geo location on a map or back to the task detail page.|
 |Exceptions | 2. System fails to load the geo location on map. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
-|Include | |	
-|Extends | |
+| Include | N/A |	
+| Extends | [View Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#8-view-task) |
 |Related Artifacts | [US 10.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#geolocation-and-maps)|
 
 <br>
@@ -413,10 +413,10 @@
 |Trigger | The User would like to edit, create, delete or bid on tasks while not connected to the internet|
 |PreCondition| The user would need to not be connected to the internet and want to make changes to their tasks|
 |PostCondition | The changes made while offline should be saved when reconnected to the internet. |
-|Flow | 1.The user may make changes to tasks while offline. <br> 2. The system should save the changes locally while not connected to the internet. <br> 3. The changes should then be saved in the database when reconnected to the internet.. <br> |
+|Flow | 1.The user may make changes to tasks while offline. <br> 2. The system should save the changes locally while not connected to the internet. <br> 3. The changes should then be saved in the database when reconnected to the internet. <br> |
 |Exceptions | 2. The user may input information incorrectly. <br> 2.1. The system should prompt the user to enter correct information. <br> 2.2 The system will then save these changes locally. <br> 2b. The system may not save the information correctly. |
-|Include | |
-|Extends | |
+|Include | [Add Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#5-add-task). [Add A Photo](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#6-add-a-photo), [Update Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#10-update-task), [Add Geo Map](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#21-add-geo-map) |
+|Extends | N/A |
 |Related Artifacts | [US 08.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#offline-behavior) |
 
 
