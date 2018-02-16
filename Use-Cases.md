@@ -121,7 +121,7 @@
 |Exceptions | 2. System fails to load the photograph. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
 |Include | |	
 |Extends | |
-|Related Artifacts |[US 09.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)).|
+|Related Artifacts |[US 09.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
 
 <br>
 <br>
