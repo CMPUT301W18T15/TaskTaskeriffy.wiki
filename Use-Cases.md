@@ -359,3 +359,27 @@
 |Extends | |
 |Related Artifacts | US 10.01.01<br>As a task requester, I want to specify a geo location on a map as further viewable details to a task of mine.|
 
+
+
+
+
+
+<br>
+<br>
+
+
+###  View Photo
+
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Provider, Task Requester |
+|Goal | View a photograph from the task detail page as a viewable detail to a task|
+|Trigger | Task Provider or Requester click See Picture when viewing task details|
+|PreCondition| In task detail page, Task Provider or Requester click see picture button.|
+|PostCondition | Task’s attached photograph displays in a new page.|
+|Flow | 1. Task Provider or Requester click See Picture. <br> 2. System presents Task Provider or Requester a image as a viewable detail to a task. <br> 3.User can see the photograph or back to the detail page.|
+|Exceptions | 2. System fails to load the photograph. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
+|Include | |	
+|Extends | |
+|Related Artifacts | US 09.02.01<br>As a task requester or provider, I want to view any attached photograph for a task.|
