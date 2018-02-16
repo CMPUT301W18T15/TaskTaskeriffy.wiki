@@ -7,16 +7,8 @@
 |Trigger | Task Requester thinks an image would help another user to understand the task|
 |PreCondition| Task Requester would need to have have the picture related to the task ready and have a task already posted.|
 |PostCondition | Picture is added to the corresponding task; both the Task Requester and the Task Provider should be able to see this image. |
-|Flow | 1. Task Requester indicated that they would like to add a photo.
-2. The system prompts the Task Requester to load the image into the app.
-3. The Task Requester uploads the image.
-3. The system checks that the picture is under the maximum (65536 bytes).
-4. System saves this image and attaches it to the corresponding task. |
-|Exceptions | 3. File size is too big.
-3.1 System prompts the Task Requester to enter a smaller picture.
-3.2 Task Requester uploads an appropriate photo.
-3.3 System saves photo and attaches it to file.
-4. Photo is not correctly stored and presents an error to the Task Requester. |
+|Flow | 1.Task Requester indicated that they would like to add a photo. 2. The system prompts the Task Requester to load the image into the app. 3. The Task Requester uploads the image. 4. The system checks that the picture is under the maximum (65536 bytes). 5. System saves this image and attaches it to the corresponding task. |
+|Exceptions | 3. File size is too big. 3.1 System prompts the Task Requester to enter a smaller picture. 3.2 Task Requester uploads an appropriate photo. 3.3 System saves photo and attaches it to file. 5. Photo is not correctly stored and presents an error to the Task Requester. |
 |Include | |
 |Extends | |
 |Related Artifacts | |
