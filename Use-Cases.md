@@ -48,3 +48,5 @@
 |Include | |
 |Extends | |
 |Related Artifacts | |
+
+### Make Offline
