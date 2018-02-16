@@ -1,4 +1,4 @@
-### User Registration
+### 1. User Registration
 
 |Category|Description|
 |--------|-----------|
@@ -9,14 +9,14 @@
 |PostCondition | User is registered to use the app and has an account |
 |Flow | 1. User indicated that they would like to create an account. <br> 2. System prompts user to enter information: username, password, and contact information. <br> 3. User submits requested information. <br> 4. System created account and saves corresponding information. <br> 4. User is now registered for TaskTaskeriffy. <br> |
 |Exceptions | 3. User does not fill out mandatory field/inputs incorrect data <br> 3.1. The System prompts the user to enter data correctly. <br> 3.2 The system saves this information accordingly. <br> 4. System is unable to save the registration |
-|Include | Login |
-|Extends | |
+|Include | [User Login](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#user-login) |
+|Extends | N/A |
 |Related Artifacts | [US 03.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) |
 
 <br>
 <br>
 
-### User Login
+### 2. User Login
 
 |Category|Description|
 |--------|-----------|
@@ -27,14 +27,14 @@
 |PostCondition | User is logged in to use the app |
 |Flow | 1.User indicates that they would like to log in. <br> 2. System prompts the user to enter their username and password. <br> 3. User enters their username and password to log in. <br> 4. System processes their request and retrieves account information. <br> 5. User is logged in |
 |Exceptions | 3. User does not fill out mandatory fields/fills out incorrect information. <br> 3.1 The system prompts the user to enter/reenter information correctly. <br> 3.2. The system processes their request and retrieves account information. <br> 4. The system does not correctly retrieve their information. <br> |
-|Include | |
-|Extends | |
+|Include | N/A |
+|Extends | N/A |
 |Related Artifacts | [US 03.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) |
 
 <br>
 <br>
 
-### Update Profile
+### 3. Update Profile
 
 |Category|Description|
 |--------|-----------|
@@ -45,14 +45,14 @@
 |PostCondition | User’s account has updated contact information |
 |Flow | 1. User indicates that they would like to edit their profile. <br> 2. The system prompts them to edit their contact information. <br> 3. System updates their contact information on their account. |
 |Exceptions | 3. System is unable to save the updated contact information |
-|Include | |
-|Extends | |
+|Include | [View Contact Information](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#view-contact-information) |
+|Extends | N/A |
 |Related Artifacts | [US 03.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) |
 
 <br>
 <br>
 
-### View Contact Information
+### 4. View Contact Information
 
 
 |Category|Description|
@@ -64,14 +64,14 @@
 |PostCondition | The user can see the corresponding contact information |
 |Flow | 1. The user can see a username on screen and clicks it. <br> 2. The system processes the request and retrieves corresponding contact information. <br> 3. The user can know see the contact information on their screen. <br> |
 |Exceptions | 2. System fails to retrieve data. <br> |
-|Include | |	
-|Extends | |
+|Include | N/A |	
+|Extends | N/A |
 |Related Artifacts | [US 03.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile)|
 
 <br>
 <br>
 
-### Add Task
+### 5. Add Task
 
 |Category|Description|
 |--------|-----------|
@@ -89,7 +89,7 @@
 <br>
 <br>
 
-### Add A Photo
+### 6. Add A Photo
 
 |Category|Description|
 |--------|-----------|
@@ -100,14 +100,14 @@
 |PostCondition | Picture is added to the corresponding task; both the Task Requester and the Task Provider should be able to see this image. |
 |Flow | 1.Task Requester indicated that they would like to add a photo. <br> 2. The system prompts the Task Requester to load the image into the app. <br> 3. The Task Requester uploads the image. <br> 4. The system checks that the picture is under the maximum (65536 bytes). <br> 5. System saves this image and attaches it to the corresponding task. <br> |
 |Exceptions | 3. File size is too big. <br> 3.1 System prompts the Task Requester to enter a smaller picture. <br> 3.2 Task Requester uploads an appropriate photo. <br> 3.3 System saves photo and attaches it to file.<br> 5. Photo is not correctly stored and presents an error to the Task Requester. <br> |
-|Include | |
-|Extends | |
+|Include | N/A |
+|Extends | [Update Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#update-task) |
 |Related Artifacts | [US 09.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs) |
 
 <br>
 <br>
 
-###  View Photo
+###  7. View Photo
 
 
 |Category|Description|
@@ -119,14 +119,14 @@
 |PostCondition | Task’s attached photograph displays in a new page.|
 |Flow | 1. Task Provider or Requester click See Picture. <br> 2. System presents Task Provider or Requester a image as a viewable detail to a task. <br> 3.User can see the photograph or back to the detail page.|
 |Exceptions | 2. System fails to load the photograph. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
-|Include | |	
-|Extends | |
+|Include | N/A |	
+|Extends | [View Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#view-task) |
 |Related Artifacts |[US 09.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
 
 <br>
 <br>
 
-### View task
+### 8. View task
 
 |Category|Description|
 |--------|-----------|
@@ -137,14 +137,14 @@
 |PostCondition | System displays attributes of task.|
 |Flow | 1. Task Requester click task from task list . <br> 2. System pull information from database. <br> 3. System displays detail about the task.<br> |
 |Exceptions | 1. Database fails to fetch item.<br> 2. task is not displayed.|
-|Include | |	
-|Extends | |
+|Include | N/A |	
+|Extends | N/A |
 |Related Artifacts | [US 01.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics), [US 09.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
 
 <br>
 <br>
 
-### Delete task
+### 9. Delete task
 
 
 |Category|Description|
@@ -156,7 +156,7 @@
 |PostCondition | On success, task is removed.
 |Flow | 1. Task Requester chooses delete option . <br> 2. System asks Task Requester to confirm. <br> 3. Task Requester confirms or cancels .<br> 4. System deletes task.|
 |Exceptions | 1. System fails to delete task<br> 2. Task Requester is notified. |
-|Include | |	
+|Include | [View Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#view-task) |	
 |Extends | |
 |Related Artifacts | [US 01.04.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics)|
 
@@ -164,7 +164,7 @@
 <br>
 
 
-### Update task
+### 10. Update task
 
 
 |Category|Description|
@@ -176,14 +176,14 @@
 |PostCondition | task description and details are updated.|
 |Flow | 1. Task Requester click an task to view and choose edit option . <br> 2. System prompts Task Requester to edit existing information. <br> 3. Task Requester enter new information .<br> 4. Task Requester choose to save the new data..<br> 5. System updates and displays new info. <br> |
 |Exceptions | 1. Task Requester cancels modification.<br> 2. System closes prompt and does not edit data. <br> 3. System fails to save new data.<br> 4. System restores previous data.|
-|Include | |	
-|Extends | |
+|Include | [View Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#view-task) |	
+|Extends | N/A |
 |Related Artifacts | [US 01.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics), [US 07.01.01 - 07.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-done) |
 
 <br>
 <br>
 
-### Search For Tasks
+### 11. Search For Tasks
 
 |Category|Description|
 |--------|-----------|
@@ -201,7 +201,7 @@
 <br>
 <br>
 
-### Place A Bid
+### 12. Place A Bid
 
 |Category|Description|
 |--------|-----------|
@@ -219,7 +219,7 @@
 <br>
 <br>
 
-### Accept A Bid
+### 13. Accept A Bid
 
 |Category|Description|
 |--------|-----------|
@@ -237,7 +237,7 @@
 <br>
 <br>
 
-### Reject A Bid
+### 14. Reject A Bid
 
 |Category|Description|
 |--------|-----------|
@@ -255,7 +255,7 @@
 <br>
 <br>
 
-###  View List of Bidded Tasks 
+###  15. View List of Bidded Tasks 
 
 |Category|Description|
 |--------|-----------|
@@ -272,7 +272,7 @@
 <br>
 <br>
 
-###  View Bids on one task
+###  16. View Bids on one task
 
 |Category|Description|
 |--------|-----------|
@@ -291,7 +291,7 @@
 <br>
 <br>
 
-###  View Assigned Tasks
+###  17. View Assigned Tasks
 
 |Category|Description|
 |--------|-----------|
@@ -308,7 +308,7 @@
 
 
 
-###  View myAssigned Tasks
+###  18. View myAssigned Tasks
 
 |Category|Description|
 |--------|-----------|
@@ -330,7 +330,7 @@
 <br>
 <br>
 
-### View Tasks Within 5 KM
+### 19. View Tasks Within 5 KM
 
 |Category|Description|
 |--------|-----------|
@@ -349,7 +349,7 @@
 <br>
 
 
-###  Add Geo Map
+###  20. Add Geo Map
 
 
 |Category|Description|
@@ -368,7 +368,7 @@
 <br>
 <br>
 
-###  View Map
+###  21. View Map
 
 
 |Category|Description|
@@ -387,7 +387,7 @@
 <br>
 <br>
 
-### Make Offline Changes
+### 22. Make Offline Changes
 
 |Category|Description|
 |--------|-----------|
