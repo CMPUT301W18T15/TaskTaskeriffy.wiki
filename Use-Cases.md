@@ -28,7 +28,7 @@
 |Flow | 1.User indicates that they would like to log in. <br> 2. System prompts the user to enter their username and password. <br> 3. User enters their username and password to log in. <br> 4. System processes their request and retrieves account information. <br> 5. User is logged in |
 |Exceptions | 3. User does not fill out mandatory fields/fills out incorrect information. <br> 3.1 The system prompts the user to enter/reenter information correctly. <br> 3.2. The system processes their request and retrieves account information. <br> 4. The system does not correctly retrieve their information. <br> |
 |Include | N/A |
-|Extends | [User Registration](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#1-user-registration) |
+|Extends | [User Registration](Use-Cases#1-user-registration) |
 |Related Artifacts | [US 03.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) |
 
 <br>
