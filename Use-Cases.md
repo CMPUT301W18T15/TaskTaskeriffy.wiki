@@ -11,7 +11,7 @@
 |Exceptions | 3. User does not fill out mandatory field/inputs incorrect data <br> 3.1. The System prompts the user to enter data correctly. <br> 3.2 The system saves this information accordingly. <br> 4. System is unable to save the registration |
 |Include | [User Login](Use-Cases#2-user-login) |
 |Extends | N/A |
-|Related Artifacts | [US 03.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) |
+|Related Artifacts | [US 03.01.01](wiki/User-Stories#user-profile) |
 
 <br>
 <br>
@@ -29,7 +29,7 @@
 |Exceptions | 3. User does not fill out mandatory fields/fills out incorrect information. <br> 3.1 The system prompts the user to enter/reenter information correctly. <br> 3.2. The system processes their request and retrieves account information. <br> 4. The system does not correctly retrieve their information. <br> |
 |Include | N/A |
 |Extends | [User Registration](Use-Cases#1-user-registration) |
-|Related Artifacts | [US 03.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) |
+|Related Artifacts | [US 03.01.01](wiki/User-Stories#user-profile) |
 
 <br>
 <br>
@@ -45,9 +45,9 @@
 |PostCondition | User’s account has updated contact information |
 |Flow | 1. User indicates that they would like to edit their profile. <br> 2. The system prompts them to edit their contact information. <br> 3. System updates their contact information on their account. |
 |Exceptions | 3. System is unable to save the updated contact information |
-|Include | [View Contact Information](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#view-contact-information) |
+|Include | [View Contact Information](Use-Cases#4-view-contact-information) |
 |Extends | N/A |
-|Related Artifacts | [US 03.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) |
+|Related Artifacts | [US 03.02.01](wiki/User-Stories#user-profile) |
 
 <br>
 <br>
@@ -66,7 +66,7 @@
 |Exceptions | 2. System fails to retrieve data. <br> |
 |Include | N/A |	
 |Extends | N/A |
-|Related Artifacts | [US 03.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile)|
+|Related Artifacts | [US 03.03.01](wiki/User-Stories#user-profile)|
 
 <br>
 <br>
@@ -83,8 +83,8 @@
 |Flow | 1.Task Requester indicates that they want to add a task. <br> 2. System prompts for Title, Description, and initial status for the task, with option of attaching photos. <br> 3. Requester will enter details of the task.<br> 4. Requester will decide to cancel adding or save it.<br> 5. System will save details and add item to task list, if Requester decide to save. <br> 6. System will cancel and return to the main page, if Requester decide to cancel the adding.|
 |Exceptions | 1. Requester does not fill out mandatory fields or Input doesn’t meet the requirement.<br> 2. System prompts again for details. <br> 3. Requester enters details.<br> 4. System saves details or cancel and return back to main page.<br> 5. <br> 6. System will cancel and return to the main page, if Requester decide to cancel the adding.|
 |Include | |	
-|Extends | [View List of All Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#15-view-list-of-all-tasks) |
-|Related Artifacts | [US 01.01.01 - 01.01.03](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics), [US 09.01.01 - 09.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
+|Extends | [View List of All Tasks](Use-Cases#15-view-list-of-all-tasks) |
+|Related Artifacts | [US 01.01.01 - 01.01.03](wiki/User-Stories#task-basics), [US 09.01.01 - 09.03.01](wiki/User-Stories#photographs)|
 
 <br>
 <br>
@@ -101,8 +101,8 @@
 |Flow | 1.Task Requester indicated that they would like to add a photo. <br> 2. The system prompts the Task Requester to load the image into the app. <br> 3. The Task Requester uploads the image. <br> 4. The system checks that the picture is under the maximum (65536 bytes). <br> 5. System saves this image and attaches it to the corresponding task. <br> |
 |Exceptions | 3. File size is too big. <br> 3.1 System prompts the Task Requester to enter a smaller picture. <br> 3.2 Task Requester uploads an appropriate photo. <br> 3.3 System saves photo and attaches it to file.<br> 5. Photo is not correctly stored and presents an error to the Task Requester. <br> |
 |Include | N/A |
-|Extends | [Update Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#update-task) |
-|Related Artifacts | [US 09.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs) |
+|Extends | [Update Task](Use-Cases#10-update-task) |
+|Related Artifacts | [US 09.01.01](wiki/User-Stories#photographs) |
 
 <br>
 <br>
@@ -120,13 +120,13 @@
 |Flow | 1. Task Provider or Requester click See Picture. <br> 2. System presents Task Provider or Requester a image as a viewable detail to a task. <br> 3.User can see the photograph or back to the detail page.|
 |Exceptions | 2. System fails to load the photograph. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
 |Include | N/A |	
-|Extends | [View Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#view-task) |
-|Related Artifacts |[US 09.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
+|Extends | [View Task](Use-Cases#8-view-task) |
+|Related Artifacts |[US 09.02.01](wiki/User-Stories#photographs)|
 
 <br>
 <br>
 
-### 8. View task
+### 8. View Task
 
 |Category|Description|
 |--------|-----------|
@@ -137,9 +137,9 @@
 |PostCondition | System displays attributes of task.|
 |Flow | 1. Task Requester click task from task list . <br> 2. System pull information from database. <br> 3. System displays detail about the task.<br> |
 |Exceptions | 1. Database fails to fetch item.<br> 2. task is not displayed.|
-|Include | [View Photo](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#7-view-photo) |	
-|Extends | [View List of All Taks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#15-view-list-of-all-tasks), [View List of Bidded Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#16-view-list-of-bidded-tasks), [View Assigned Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#18-view-assigned-tasks), [View myAssigned Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#19-view-myassigned-tasks) |
-|Related Artifacts | [US 01.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics), [US 09.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#photographs)|
+|Include | [View Photo](Use-Cases#7-view-photo) |	
+|Extends | [View List of All Taks](Use-Cases#15-view-list-of-all-tasks), [View List of Bidded Tasks](Use-Cases#16-view-list-of-bidded-tasks), [View Assigned Tasks](Use-Cases#18-view-assigned-tasks), [View myAssigned Tasks](Use-Cases#19-view-myassigned-tasks) |
+|Related Artifacts | [US 01.02.01](wiki/User-Stories#task-basics), [US 09.02.01](wiki/User-Stories#photographs)|
 
 <br>
 <br>
@@ -156,9 +156,9 @@
 |PostCondition | On success, task is removed.
 |Flow | 1. Task Requester chooses delete option . <br> 2. System asks Task Requester to confirm. <br> 3. Task Requester confirms or cancels .<br> 4. System deletes task.|
 |Exceptions | 1. System fails to delete task<br> 2. Task Requester is notified. |
-|Include | [View Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#view-task) |	
-|Extends | [View List of All Taks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#15-view-list-of-all-tasks), [View List of Bidded Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#16-view-list-of-bidded-tasks), [View Assigned Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#18-view-assigned-tasks), [View myAssigned Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#19-view-myassigned-tasks) |
-|Related Artifacts | [US 01.04.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics)|
+|Include | [View Task](Use-Cases#8-view-task) |	
+|Extends | [View List of All Taks](Use-Cases#15-view-list-of-all-tasks), [View List of Bidded Tasks](Use-Cases#16-view-list-of-bidded-tasks), [View Assigned Tasks](Use-Cases#18-view-assigned-tasks), [View myAssigned Tasks](Use-Cases#19-view-myassigned-tasks) |
+|Related Artifacts | [US 01.04.01](User-Stories#task-basics)|
 
 <br>
 <br>
