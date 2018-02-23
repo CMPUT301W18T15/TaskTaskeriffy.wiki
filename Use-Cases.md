@@ -9,7 +9,7 @@
 |PostCondition | User is registered to use the app and has an account |
 |Flow | 1. User indicated that they would like to create an account. <br> 2. System prompts user to enter information: username, password, and contact information. <br> 3. User submits requested information. <br> 4. System created account and saves corresponding information. <br> 4. User is now registered for TaskTaskeriffy. <br> |
 |Exceptions | 3. User does not fill out mandatory field/inputs incorrect data <br> 3.1. The System prompts the user to enter data correctly. <br> 3.2 The system saves this information accordingly. <br> 4. System is unable to save the registration |
-|Include | [User Login](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#user-login) |
+|Include | [User Login](Use-Cases#user-login) |
 |Extends | N/A |
 |Related Artifacts | [US 03.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#user-profile) |
 
