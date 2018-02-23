@@ -11,7 +11,7 @@
 |Exceptions | 3. User does not fill out mandatory field/inputs incorrect data <br> 3.1. The System prompts the user to enter data correctly. <br> 3.2 The system saves this information accordingly. <br> 4. System is unable to save the registration |
 |Include | [User Login](Use-Cases#2-user-login) |
 |Extends | N/A |
-|Related Artifacts | [US 03.01.01](wiki/User-Stories#user-profile) |
+|Related Artifacts | [US 03.01.01](User-Stories#user-profile) |
 
 <br>
 <br>
@@ -29,7 +29,7 @@
 |Exceptions | 3. User does not fill out mandatory fields/fills out incorrect information. <br> 3.1 The system prompts the user to enter/reenter information correctly. <br> 3.2. The system processes their request and retrieves account information. <br> 4. The system does not correctly retrieve their information. <br> |
 |Include | N/A |
 |Extends | [User Registration](Use-Cases#1-user-registration) |
-|Related Artifacts | [US 03.01.01](wiki/User-Stories#user-profile) |
+|Related Artifacts | [US 03.01.01](User-Stories#user-profile) |
 
 <br>
 <br>
@@ -47,7 +47,7 @@
 |Exceptions | 3. System is unable to save the updated contact information |
 |Include | [View Contact Information](Use-Cases#4-view-contact-information) |
 |Extends | N/A |
-|Related Artifacts | [US 03.02.01](wiki/User-Stories#user-profile) |
+|Related Artifacts | [US 03.02.01](User-Stories#user-profile) |
 
 <br>
 <br>
@@ -66,7 +66,7 @@
 |Exceptions | 2. System fails to retrieve data. <br> |
 |Include | N/A |	
 |Extends | N/A |
-|Related Artifacts | [US 03.03.01](wiki/User-Stories#user-profile)|
+|Related Artifacts | [US 03.03.01](User-Stories#user-profile)|
 
 <br>
 <br>
@@ -84,7 +84,7 @@
 |Exceptions | 1. Requester does not fill out mandatory fields or Input doesn’t meet the requirement.<br> 2. System prompts again for details. <br> 3. Requester enters details.<br> 4. System saves details or cancel and return back to main page.<br> 5. <br> 6. System will cancel and return to the main page, if Requester decide to cancel the adding.|
 |Include | |	
 |Extends | [View List of All Tasks](Use-Cases#15-view-list-of-all-tasks) |
-|Related Artifacts | [US 01.01.01 - 01.01.03](wiki/User-Stories#task-basics), [US 09.01.01 - 09.03.01](wiki/User-Stories#photographs)|
+|Related Artifacts | [US 01.01.01 - 01.01.03](User-Stories#task-basics), [US 09.01.01 - 09.03.01](User-Stories#photographs)|
 
 <br>
 <br>
@@ -102,7 +102,7 @@
 |Exceptions | 3. File size is too big. <br> 3.1 System prompts the Task Requester to enter a smaller picture. <br> 3.2 Task Requester uploads an appropriate photo. <br> 3.3 System saves photo and attaches it to file.<br> 5. Photo is not correctly stored and presents an error to the Task Requester. <br> |
 |Include | N/A |
 |Extends | [Update Task](Use-Cases#10-update-task) |
-|Related Artifacts | [US 09.01.01](wiki/User-Stories#photographs) |
+|Related Artifacts | [US 09.01.01](User-Stories#photographs) |
 
 <br>
 <br>
@@ -121,7 +121,7 @@
 |Exceptions | 2. System fails to load the photograph. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
 |Include | N/A |	
 |Extends | [View Task](Use-Cases#8-view-task) |
-|Related Artifacts |[US 09.02.01](wiki/User-Stories#photographs)|
+|Related Artifacts |[US 09.02.01](User-Stories#photographs)|
 
 <br>
 <br>
@@ -139,7 +139,7 @@
 |Exceptions | 1. Database fails to fetch item.<br> 2. task is not displayed.|
 |Include | [View Photo](Use-Cases#7-view-photo) |	
 |Extends | [View List of All Taks](Use-Cases#15-view-list-of-all-tasks), [View List of Bidded Tasks](Use-Cases#16-view-list-of-bidded-tasks), [View Assigned Tasks](Use-Cases#18-view-assigned-tasks), [View myAssigned Tasks](Use-Cases#19-view-myassigned-tasks) |
-|Related Artifacts | [US 01.02.01](wiki/User-Stories#task-basics), [US 09.02.01](wiki/User-Stories#photographs)|
+|Related Artifacts | [US 01.02.01](User-Stories#task-basics), [US 09.02.01](wiki/User-Stories#photographs)|
 
 <br>
 <br>
@@ -176,9 +176,9 @@
 |PostCondition | task description and details are updated.|
 |Flow | 1. Task Requester click an task to view and choose edit option . <br> 2. System prompts Task Requester to edit existing information. <br> 3. Task Requester enter new information .<br> 4. Task Requester choose to save the new data..<br> 5. System updates and displays new info. <br> |
 |Exceptions | 1. Task Requester cancels modification.<br> 2. System closes prompt and does not edit data. <br> 3. System fails to save new data.<br> 4. System restores previous data.|
-|Include | [View Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#view-task) |	
+|Include | [View Task](Use-Cases#view-task) |	
 |Extends | N/A |
-|Related Artifacts | [US 01.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-basics), [US 07.01.01 - 07.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-done) |
+|Related Artifacts | [US 01.03.01](User-Stories#task-basics), [US 07.01.01 - 07.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-done) |
 
 <br>
 <br>
@@ -195,8 +195,8 @@
 |Flow | 1.Task Provider would click on the search bar and type keywords into it. <br> 2. The system would look for and return the task entries that contained these keywords. <br> 3. The system would display these tasks on the screen. <br> 4. The Task Provider may then pick a task if they wish. |
 |Exceptions | 2. The system may crash while searching for tasks matching the keywords. |
 |Include | N/A |
-|Extends | [View myAssigned Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#19-view-myassigned-tasks) |
-|Related Artifacts | [US 04.01.01, US 04.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#searching) |
+|Extends | [View myAssigned Tasks](Use-Cases#19-view-myassigned-tasks) |
+|Related Artifacts | [US 04.01.01, US 04.02.01](User-Stories#searching) |
 
 <br>
 <br>
@@ -213,8 +213,8 @@
 |Flow | 1.Task Provider should select a task and place their bid. <br> 2. The system should update the task to reflect this information. <br> 3. The new information should be displayed on the app. <br> |
 |Exceptions | 2. The system may crash while searching for tasks matching the keywords. |
 |Include | N/A |
-|Extends | [View List of Bidded Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#16-view-list-of-bidded-tasks) |
-|Related Artifacts | [US 05.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
+|Extends | [View List of Bidded Tasks](Use-Cases#16-view-list-of-bidded-tasks) |
+|Related Artifacts | [US 05.01.01](User-Stories#task-bidding) |
 
 <br>
 <br>
@@ -229,10 +229,10 @@
 |PreCondition| 1. Task Requester has logged in <br> 2. Task Requester has created tasks <br> 3. Task Requester has at least 1 bid on the task |
 |PostCondition | The bid has been successfully accepted and the task changes status to Assigned.|
 |Flow | 1. The Task Requester clicks on a task to view all the bids made. <br> 2. The Task Requester selects the best bid and accepts this one. <br> 3. The system saves the new status of the task and removed all the other bids on this task. <br> 4. The status of the task is changed as the bid has been accepted. |
-|Exceptions |  |
-|Include | |
-|Extends | [View List of Bidded Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#16-view-list-of-bidded-tasks) |
-|Related Artifacts | [US 05.06.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
+|Exceptions | N/A |
+|Include | N/A |
+|Extends | [View List of Bidded Tasks](Use-Cases#16-view-list-of-bidded-tasks) |
+|Related Artifacts | [US 05.06.01](User-Stories#task-bidding) |
 
 <br>
 <br>
@@ -249,8 +249,8 @@
 |Flow | 1. Task Requester registers or logs in/ <br> 2. Task Requester goes to main page to see their tasks <br> 3. Task Requester clicks on the task to go to the view page <br> 4. Task Requester can see all the bids <br> 5. Task Requester rejects a bid <br> 6. The bid is successfully rejected |
 |Exceptions |  |
 |Include | N/A |
-|Extends | [View List of Bidded Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#16-view-list-of-bidded-tasks) |
-|Related Artifacts | [US 05.07.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
+|Extends | [View List of Bidded Tasks](Use-Cases#16-view-list-of-bidded-tasks) |
+|Related Artifacts | [US 05.07.01](User-Stories#task-bidding) |
 
 <br>
 <br>
@@ -267,8 +267,8 @@
 |Flow | 1. Task Requester logs in. <br> 2. Task requester is taken to a list of all their tasks. <br> |
 |Exceptions | 2. System fails to retrieve data. <br> 2.1 System notify the user.  
 |Include | N/A |	
-|Extends | [User Login](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#2-user-login) |
-|Related Artifacts | [US 05.04.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
+|Extends | [User Login](Use-Cases#2-user-login) |
+|Related Artifacts | [US 05.04.01](User-Stories#task-bidding) |
 <br>
 <br>
 
@@ -284,8 +284,8 @@
 |Flow | 1. Task Requester click view bided task list at main page. <br> 2. System presents Task Requester’s list of bided task.|
 |Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
 |Include | N/A |	
-|Extends | [View List of All Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#15-view-list-of-all-tasks) |
-|Related Artifacts | [US 05.04.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
+|Extends | [View List of All Tasks](Use-Cases#15-view-list-of-all-tasks) |
+|Related Artifacts | [US 05.04.01](User-Stories#task-bidding) |
 <br>
 <br>
 
@@ -301,8 +301,8 @@
 |Flow | 1. In my bided task list, Task Requester click one task to view all bids. <br> 2. System presents Task Requester with all bids on this task.|
 |Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
 |Include | N/A |	
-|Extends | [View Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#8-view-task) |
-|Related Artifacts | [US 05.05.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-bidding) |
+|Extends | [View Task](Use-Cases#8-view-task) |
+|Related Artifacts | [US 05.05.01](User-Stories#task-bidding) |
 
 
 <br>
@@ -321,7 +321,7 @@
 |Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
 |Include | N/A |	
 |Extends | N/A |
-|Related Artifacts | [US 06.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-assigned)|
+|Related Artifacts | [US 06.02.01](User-Stories#task-assigned)|
 
 
 
@@ -338,7 +338,7 @@
 |Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.|
 |Include | N/A |	
 |Extends | N/A |
-|Related Artifacts | [US 06.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#task-assigned)|
+|Related Artifacts | [US 06.01.01](User-Stories#task-assigned)|
 
 
 
@@ -359,8 +359,8 @@
 |Flow | 1. Task Requester requests to view available tasks with 5 km. <br> 2. System returns a map view of all the tasks within 5 km. <br> 3. Task Requester is able to look at all the bidded and requested tasks within 5 km of his current location. |
 |Exceptions | 2. System may be unable to retrieve map view.  |
 |Include | N/A |	
-|Extends | [View All Tasks](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#15-view-list-of-all-tasks) |
-|Related Artifacts | [US 10.03.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#geolocation-and-maps) |
+|Extends | [View All Tasks](Use-Cases#15-view-list-of-all-tasks) |
+|Related Artifacts | [US 10.03.01](User-Stories#geolocation-and-maps) |
 
 <br>
 <br>
@@ -379,8 +379,8 @@
 |Flow | 1. Task Requester click add location. <br> 2. System presents Task Requester a map to choose where the task is.| <br> 3.User cancel or confirm adding.| <br> 4. System stores the location and return back or cancel adding and return back.|
 |Exceptions | 1. System fails to load the map. <br> 2. System notify the user and return back. 
 |Include | N/A |	
-|Extends | [Update Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#10-update-task) |
-|Related Artifacts | [US 10.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#geolocation-and-maps)|
+|Extends | [Update Task](Use-Cases#10-update-task) |
+|Related Artifacts | [US 10.01.01](User-Stories#geolocation-and-maps)|
 
 <br>
 <br>
@@ -398,8 +398,8 @@
 |Flow | 1. Task Provider or Requester click Show On Map. <br> 2. System presents Task Provider or Requester geo location as a viewable detail to a task. <br> 3.User can see the geo location on a map or back to the task detail page.|
 |Exceptions | 2. System fails to load the geo location on map. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
 | Include | N/A |	
-| Extends | [View Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#8-view-task) |
-|Related Artifacts | [US 10.02.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#geolocation-and-maps)|
+| Extends | [View Task](Use-Cases#8-view-task) |
+|Related Artifacts | [US 10.02.01](User-Stories#geolocation-and-maps)|
 
 <br>
 <br>
@@ -415,9 +415,9 @@
 |PostCondition | The changes made while offline should be saved when reconnected to the internet. |
 |Flow | 1.The user may make changes to tasks while offline. <br> 2. The system should save the changes locally while not connected to the internet. <br> 3. The changes should then be saved in the database when reconnected to the internet. <br> |
 |Exceptions | 2. The user may input information incorrectly. <br> 2.1. The system should prompt the user to enter correct information. <br> 2.2 The system will then save these changes locally. <br> 2b. The system may not save the information correctly. |
-|Include | [Add Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#5-add-task). [Add A Photo](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#6-add-a-photo), [Update Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#10-update-task), [Add Geo Map](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#21-add-geo-map) |
+|Include | [Add Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#5-add-task). [Add A Photo](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#6-add-a-photo), [Update Task](Use-Cases#10-update-task), [Add Geo Map](Use-Cases#21-add-geo-map) |
 |Extends | N/A |
-|Related Artifacts | [US 08.01.01](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#offline-behavior) |
+|Related Artifacts | [US 08.01.01](User-Stories#offline-behavior) |
 
 <br>
 <br>
@@ -435,7 +435,7 @@
 |Exceptions | 1. User may input invalid message. <br> 1.1 The system will prompt the user to enter a valid message. <br> 1.2 The system will then save this message. <br> 2. System cannot correctly retrieve/store data/ <br> 2.1. The system informs the user of this error. <br> |
 |Include | N/A |
 |Extends | N/A |
-|Related Artifacts | [Wow Factor](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories#wow-factor) |
+|Related Artifacts | [Wow Factor](User-Stories#wow-factor) |
 
 <br>
 <br>
