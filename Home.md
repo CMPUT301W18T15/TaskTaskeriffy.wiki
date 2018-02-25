@@ -15,3 +15,6 @@ This team consists of:
 * [User Interface Mockup & Storyboard](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Interface-Mockup-&-Storyboard)
 * [Release Plan](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Release-Plan)
 * [Glossary and Information Sources](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Glossary-and-Information-Sources)
+
+## Project Part III
+* [UML Diagram]()
