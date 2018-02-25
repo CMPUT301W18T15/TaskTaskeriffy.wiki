@@ -1,0 +1,1 @@
+On February 25th 2018, the glossary was improved and extended as per request of our assigned TA.
