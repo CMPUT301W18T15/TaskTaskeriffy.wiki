@@ -442,4 +442,4 @@
 
 
 
-On February 25th 2018, the user cases were improved to include more detail at the request of our assigned TA.
+On February 25th 2018, the user cases were improved at the request of our assigned TA. These improvements included: replacing the general term "user" with the more specific terms "Task Requester/Provider" and making the hyperlinks more relative.
