@@ -2,13 +2,13 @@
 
 |Category|Description|
 |--------|-----------|
-|Participating Actors | User |
+|Participating Actors | Task Requester, Task Provider |
 |Goal | Register an account on TaskTaskeriffy |
-|Trigger | User would like to request/provide assistance on a task |
-|PreCondition| User has not already registered |
-|PostCondition | User is registered to use the app and has an account |
-|Flow | 1. User indicated that they would like to create an account. <br> 2. System prompts user to enter information: username, password, and contact information. <br> 3. User submits requested information. <br> 4. System created account and saves corresponding information. <br> 4. User is now registered for TaskTaskeriffy. <br> |
-|Exceptions | 3. User does not fill out mandatory field/inputs incorrect data <br> 3.1. The System prompts the user to enter data correctly. <br> 3.2 The system saves this information accordingly. <br> 4. System is unable to save the registration |
+|Trigger | Task Provider/Requester would like to request/provide assistance on a task |
+|PreCondition| Task Provider/Requester has not already registered |
+|PostCondition | Task Provider/Requester is registered to use the app and has an account |
+|Flow | 1. Task Provider/Requester indicated that they would like to create an account. <br> 2. System prompts Task Provider/Requester to enter information: username, password, and contact information. <br> 3. Task Provider/Requester submits requested information. <br> 4. System created account and saves corresponding information. <br> 4. Task Provider/Requester is now registered for TaskTaskeriffy. <br> |
+|Exceptions | 3. Task Provider/Requester does not fill out mandatory field/inputs incorrect data <br> 3.1. The System prompts the Task Provider/Requester to enter data correctly. <br> 3.2 The system saves this information accordingly. <br> 4. System is unable to save the registration |
 |Include | [User Login](Use-Cases#2-user-login) |
 |Extends | N/A |
 |Related Artifacts | [US 03.01.01](User-Stories#user-profile) |
@@ -20,13 +20,13 @@
 
 |Category|Description|
 |--------|-----------|
-|Participating Actors | User |
+|Participating Actors | Task Provider/Requester |
 |Goal | Log into personal TaskTaskeriffy account |
-|Trigger | User would like to access their TaskTaskeriffy account |
-|PreCondition| User has registered an account with TaskTaskeriffy |
-|PostCondition | User is logged in to use the app |
-|Flow | 1.User indicates that they would like to log in. <br> 2. System prompts the user to enter their username and password. <br> 3. User enters their username and password to log in. <br> 4. System processes their request and retrieves account information. <br> 5. User is logged in |
-|Exceptions | 3. User does not fill out mandatory fields/fills out incorrect information. <br> 3.1 The system prompts the user to enter/reenter information correctly. <br> 3.2. The system processes their request and retrieves account information. <br> 4. The system does not correctly retrieve their information. <br> |
+|Trigger | Task Provider/Requester would like to access their TaskTaskeriffy account |
+|PreCondition| Task Provider/Requester has registered an account with TaskTaskeriffy |
+|PostCondition | Task Provider/Requester is logged in to use the app |
+|Flow | 1. Task Provider/Requester indicates that they would like to log in. <br> 2. System prompts the Task Provider/Requester to enter their username and password. <br> 3. Task Provider/Requester enters their username and password to log in. <br> 4. System processes their request and retrieves account information. <br> 5. Task Provider/Requester is logged in |
+|Exceptions | 3. Task Provider/Requester does not fill out mandatory fields/fills out incorrect information. <br> 3.1 The system prompts the Task Provider/Requester to enter/reenter information correctly. <br> 3.2. The system processes their request and retrieves account information. <br> 4. The system does not correctly retrieve their information. <br> |
 |Include | N/A |
 |Extends | [User Registration](Use-Cases#1-user-registration) |
 |Related Artifacts | [US 03.01.01](User-Stories#user-profile) |
@@ -38,12 +38,12 @@
 
 |Category|Description|
 |--------|-----------|
-|Participating Actors | User |
+|Participating Actors | Task Provider/Requester |
 |Goal | Update contact information in my own profile |
-|Trigger | User would like to update his contact information. |
-|PreCondition| User is logged into their account |
-|PostCondition | User’s account has updated contact information |
-|Flow | 1. User indicates that they would like to edit their profile. <br> 2. The system prompts them to edit their contact information. <br> 3. System updates their contact information on their account. |
+|Trigger | Task Provider/Requester would like to update his contact information. |
+|PreCondition| Task Provider/Requester is logged into their account |
+|PostCondition | Task Provider/Requester’s account has updated contact information |
+|Flow | 1. Task Provider/Requester indicates that they would like to edit their profile. <br> 2. The system prompts them to edit their contact information. <br> 3. System updates their contact information on their account. |
 |Exceptions | 3. System is unable to save the updated contact information |
 |Include | [View Contact Information](Use-Cases#4-view-contact-information) |
 |Extends | N/A |
@@ -57,12 +57,12 @@
 
 |Category|Description|
 |--------|-----------|
-|Participating Actors | User |
+|Participating Actors | Task Provider/Requester |
 |Goal | Click on username and view the corresponding contact information |
 |Trigger | Click on username displayed in app |
 |PreCondition| Owner is in the app and would has a username visible to them |
-|PostCondition | The user can see the corresponding contact information |
-|Flow | 1. The user can see a username on screen and clicks it. <br> 2. The system processes the request and retrieves corresponding contact information. <br> 3. The user can know see the contact information on their screen. <br> |
+|PostCondition | The Task Provider/Requester can see the corresponding contact information |
+|Flow | 1. The Task Provider/Requester can see a username on screen and clicks it. <br> 2. The system processes the request and retrieves corresponding contact information. <br> 3. The Task Provider/Requester can know see the contact information on their screen. <br> |
 |Exceptions | 2. System fails to retrieve data. <br> |
 |Include | N/A |	
 |Extends | N/A |
@@ -95,7 +95,7 @@
 |--------|-----------|
 |Participating Actors | Task Requester |
 |Goal | To add an image to a task the Task Requester has posted. |
-|Trigger | Task Requester thinks an image would help another user to understand the task. |
+|Trigger | Task Requester thinks an image would help another Task Provider to understand the task. |
 |PreCondition| Task Requester would need to have have the picture related to the task ready and have a task already posted.|
 |PostCondition | Picture is added to the corresponding task; both the Task Requester and the Task Provider should be able to see this image. |
 |Flow | 1.Task Requester indicated that they would like to add a photo. <br> 2. The system prompts the Task Requester to load the image into the app. <br> 3. The Task Requester uploads the image. <br> 4. The system checks that the picture is under the maximum (65536 bytes). <br> 5. System saves this image and attaches it to the corresponding task. <br> |
@@ -113,11 +113,11 @@
 |Category|Description|
 |--------|-----------|
 |Participating Actors | Task Provider, Task Requester |
-|Goal | View a photograph from the task detail page as a viewable detail to a task|
+|Goal | View a photograph from the task detail page as a view-able detail to a task|
 |Trigger | Task Provider or Requester click See Picture when viewing task details|
 |PreCondition| In task detail page, Task Provider or Requester click see picture button.|
 |PostCondition | Task’s attached photograph displays in a new page.|
-|Flow | 1. Task Provider or Requester click See Picture. <br> 2. System presents Task Provider or Requester a image as a viewable detail to a task. <br> 3.User can see the photograph or back to the detail page.|
+|Flow | 1. Task Provider or Requester click See Picture. <br> 2. System presents Task Provider or Requester a image as a viewable detail to a task. <br> 3.Task Provider/Requester can see the photograph or back to the detail page.|
 |Exceptions | 2. System fails to load the photograph. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
 |Include | N/A |	
 |Extends | [View Task](Use-Cases#8-view-task) |
@@ -265,7 +265,7 @@
 |PreCondition| Task Requester has logged in |
 |PostCondition | System presents Task Requester’s list of tasks |
 |Flow | 1. Task Requester logs in. <br> 2. Task requester is taken to a list of all their tasks. <br> |
-|Exceptions | 2. System fails to retrieve data. <br> 2.1 System notify the user.  
+|Exceptions | 2. System fails to retrieve data. <br> 2.1 System notify the Task Provider/Requester.  
 |Include | N/A |	
 |Extends | [User Login](Use-Cases#2-user-login) |
 |Related Artifacts | [US 05.04.01](User-Stories#task-bidding) |
@@ -282,7 +282,7 @@
 |PreCondition| Task Requester click view bided task list at main page.|
 |PostCondition | System presents Task Requester’s list of bided task.|
 |Flow | 1. Task Requester click view bided task list at main page. <br> 2. System presents Task Requester’s list of bided task.|
-|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
+|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the Task Requester.  
 |Include | N/A |	
 |Extends | [View List of All Tasks](Use-Cases#15-view-list-of-all-tasks) |
 |Related Artifacts | [US 05.04.01](User-Stories#task-bidding) |
@@ -299,7 +299,7 @@
 |PreCondition| In my bided task list, Task Requester click one task to view all bids.|
 |PostCondition | System presents Task Requester with all bids on this task.|
 |Flow | 1. In my bided task list, Task Requester click one task to view all bids. <br> 2. System presents Task Requester with all bids on this task.|
-|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
+|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the Task Requester.  
 |Include | N/A |	
 |Extends | [View Task](Use-Cases#8-view-task) |
 |Related Artifacts | [US 05.05.01](User-Stories#task-bidding) |
@@ -318,7 +318,7 @@
 |PreCondition| In main page, Task Requester click to view the assigned tasks.|
 |PostCondition | System presents Task Requester with a list of my tasks with status”assigned” and each task with its task provider username, title, status, and accepted bid.|
 |Flow | 1. In main page, Task Requester click to view the assigned tasks. <br> 2. System presents Task Requester with a list of my tasks with status “assigned” and each task with its task provider username, title, status, and accepted bid.|
-|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.  
+|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the Task Requester.  
 |Include | N/A |	
 |Extends | N/A |
 |Related Artifacts | [US 06.02.01](User-Stories#task-assigned)|
@@ -335,7 +335,7 @@
 |PreCondition| In main page, Task Provider click to view the assigned tasks.|
 |PostCondition | System presents Task Provider with a list of tasks assigned to me and each task with its Task Provider’s username, title, status, and my accepted bid.|
 |Flow | 1. In main page, Task Provider click to view the assigned tasks. <br> 2. System presents Task Provider with a list of tasks assigned to me and each task with its Task Provider’s username, title, status, and my accepted bid.|
-|Exceptions | 1. System fails to retrieve data. <br> 2. System notify the user.|
+|Exceptions | 1. System fails to retrieve data. <br> 2. System notifys the Task Provider.|
 |Include | N/A |	
 |Extends | N/A |
 |Related Artifacts | [US 06.01.01](User-Stories#task-assigned)|
@@ -376,8 +376,8 @@
 |Trigger | Task Requester click add location when adding or updating task|
 |PreCondition| When adding or updating task, Task Requester click add location to specify a geolocation to a task.|
 | PostCondition | Task’s geo location has been added to the task detail.|
-|Flow | 1. Task Requester click add location. <br> 2. System presents Task Requester a map to choose where the task is.| <br> 3.User cancel or confirm adding.| <br> 4. System stores the location and return back or cancel adding and return back.|
-|Exceptions | 1. System fails to load the map. <br> 2. System notify the user and return back. 
+|Flow | 1. Task Requester click add location. <br> 2. System presents Task Requester a map to choose where the task is.| <br> 3.Task Requester cancel or confirm adding.| <br> 4. System stores the location and return back or cancel adding and return back.|
+|Exceptions | 1. System fails to load the map. <br> 2. System notify the Task Requester and return back. 
 |Include | N/A |	
 |Extends | [Update Task](Use-Cases#10-update-task) |
 |Related Artifacts | [US 10.01.01](User-Stories#geolocation-and-maps)|
@@ -395,7 +395,7 @@
 |Trigger | Task Provider or Requester click Show On Map when viewing task details.|
 |PreCondition| In task detail page, Task Provider or Requester click Show On Map button.|
 |PostCondition | Task’s specified geo location displays in a new page.|
-|Flow | 1. Task Provider or Requester click Show On Map. <br> 2. System presents Task Provider or Requester geo location as a viewable detail to a task. <br> 3.User can see the geo location on a map or back to the task detail page.|
+|Flow | 1. Task Provider or Requester click Show On Map. <br> 2. System presents Task Provider or Requester geo location as a viewable detail to a task. <br> 3.Task Provider/Requester can see the geo location on a map or back to the task detail page.|
 |Exceptions | 2. System fails to load the geo location on map. <br> 2.1 System display an error <br> 2.2 System return to step 1 (task detail page).
 | Include | N/A |	
 | Extends | [View Task](Use-Cases#8-view-task) |
@@ -409,12 +409,12 @@
 |Category|Description|
 |--------|-----------|
 |Participating Actors | Task Provider, Task Requester |
-|Goal | To add, edit, delete or bid on tasks while not connect to the internet and have those changes be saved when the User reconnects to the network. |
-|Trigger | The User would like to edit, create, delete or bid on tasks while not connected to the internet|
-|PreCondition| The user would need to not be connected to the internet and want to make changes to their tasks|
+|Goal | To add, edit, delete or bid on tasks while not connect to the internet and have those changes be saved when the Task Provider/Requester reconnects to the network. |
+|Trigger | The Task Provider/Requester would like to edit, create, delete or bid on tasks while not connected to the internet|
+|PreCondition| The Task Provider/Requester would need to not be connected to the internet and want to make changes to their tasks|
 |PostCondition | The changes made while offline should be saved when reconnected to the internet. |
-|Flow | 1.The user may make changes to tasks while offline. <br> 2. The system should save the changes locally while not connected to the internet. <br> 3. The changes should then be saved in the database when reconnected to the internet. <br> |
-|Exceptions | 2. The user may input information incorrectly. <br> 2.1. The system should prompt the user to enter correct information. <br> 2.2 The system will then save these changes locally. <br> 2b. The system may not save the information correctly. |
+|Flow | 1.The Task Provider/Requester may make changes to tasks while offline. <br> 2. The system should save the changes locally while not connected to the internet. <br> 3. The changes should then be saved in the database when reconnected to the internet. <br> |
+|Exceptions | 2. The Task Provider/Requester may input information incorrectly. <br> 2.1. The system should prompt the Task Provider/Requester to enter correct information. <br> 2.2 The system will then save these changes locally. <br> 2b. The system may not save the information correctly. |
 |Include | [Add Task](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#5-add-task). [Add A Photo](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases#6-add-a-photo), [Update Task](Use-Cases#10-update-task), [Add Geo Map](Use-Cases#21-add-geo-map) |
 |Extends | N/A |
 |Related Artifacts | [US 08.01.01](User-Stories#offline-behavior) |
@@ -426,13 +426,13 @@
 
 |Category|Description|
 |--------|-----------|
-|Participating Actors | User |
+|Participating Actors | Task Provider/Requester |
 |Goal | To sent private messages to other users in the app |
-|Trigger | User would like to communicate with another to discuss tasks |
+|Trigger | Task Provider/Requester would like to communicate with another to discuss tasks |
 |PreCondition| Task Requester has assigned a task to a Task Provider |
-|PostCondition | Message is securely send between the two users. |
-|Flow | 1. User indicated that they would like to send/read a message. <br> 2. The system would retrieve the messages and display them on the screen/send message. <br> 3. User would be able to see the messages on their screen. <br> |
-|Exceptions | 1. User may input invalid message. <br> 1.1 The system will prompt the user to enter a valid message. <br> 1.2 The system will then save this message. <br> 2. System cannot correctly retrieve/store data/ <br> 2.1. The system informs the user of this error. <br> |
+|PostCondition | Message is securely send between the two Task Providers/Requesters. |
+|Flow | 1. Task Provider/Requester indicated that they would like to send/read a message. <br> 2. The system would retrieve the messages and display them on the screen/send message. <br> 3. Task Provider/Requester would be able to see the messages on their screen. <br> |
+|Exceptions | 1. Task Provider/Requester may input invalid message. <br> 1.1 The system will prompt the Task Provider/Requester to enter a valid message. <br> 1.2 The system will then save this message. <br> 2. System cannot correctly retrieve/store data/ <br> 2.1. The system informs the Task Provider/Requester of this error. <br> |
 |Include | N/A |
 |Extends | N/A |
 |Related Artifacts | [Wow Factor](User-Stories#wow-factor) |
