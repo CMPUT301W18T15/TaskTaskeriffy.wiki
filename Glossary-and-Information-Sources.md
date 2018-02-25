@@ -6,6 +6,13 @@
 **Task**: A piece of work to be done or undertaken. 
 (Source: https://en.oxforddictionaries.com/definition/user)
 
+**Status**: Status refers to the current state that a requester task is in:  
+* **Requested**: This status implies a Task Requester has submitted a task but it has not currently been bid on.
+* **Bidded**: This status implies at least one Task Provider has placed a bid on this task.
+* **Assigned**: This status implies a Task Requester has accepted a bid on this task and the task has been assigned to the corresponding Task Provider.
+* **Completed**: This status implies a Task Provider has completed a task.
+* **Fulfilled**: This status implies that the Task Requester as verified that the task has been completed according to the correct specifications.
+
 **Task Requester**: Person on the demand side of marketplaces receiving goods and services.
 (Source: https://rachelbotsman.com/work/the-sharing-economy-dictionary-of-commonly-used-terms/)  
   
