@@ -6,6 +6,9 @@
 **Task**: A piece of work to be done or undertaken. 
 (Source: https://en.oxforddictionaries.com/definition/user)
 
+**Bid**: An offer to do work or supply goods at a stated price; a tender. 
+(Source: https://en.oxforddictionaries.com/definition/user)
+
 **Status**: Status refers to the current state that a requester task is in:  
 * **Requested**: This status implies a Task Requester has submitted a task but it has not currently been bid on.
 * **Bidded**: This status implies at least one Task Provider has placed a bid on this task.
@@ -32,9 +35,6 @@ Examples include:
 * A gardener looking from gardening tasks to perform, such as mowing a lawn, trimming a hedge.
 * A contractor looking for home-remodelling tasks.
 * A house-keeper looking for a cleaning/home-maintenance tasks.
-
-**Bid**: An offer to do work or supply goods at a stated price; a tender. 
-(Source: https://en.oxforddictionaries.com/definition/user)
 
 
 # MIT License
