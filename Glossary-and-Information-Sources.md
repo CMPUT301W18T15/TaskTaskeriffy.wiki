@@ -9,7 +9,7 @@
 **Bid**: An offer to do work or supply goods at a stated price; a tender. 
 (Source: https://en.oxforddictionaries.com/definition/user)
 
-**Status**: Status refers to the current state that a requester task is in:  
+**Status**: Status refers to the current state that a task is in:  
 * **Requested**: This status implies a Task Requester has submitted a task but it has not currently been bid on.
 * **Bidded**: This status implies at least one Task Provider has placed a bid on this task.
 * **Assigned**: This status implies a Task Requester has accepted a bid on this task and the task has been assigned to the corresponding Task Provider.
