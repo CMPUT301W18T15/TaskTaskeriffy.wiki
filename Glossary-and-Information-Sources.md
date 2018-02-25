@@ -6,11 +6,25 @@
 **Task**: A piece of work to be done or undertaken. 
 (Source: https://en.oxforddictionaries.com/definition/user)
 
-**Provider**: Person on the supply side of marketplaces providing goods and services.
-(Source: https://rachelbotsman.com/work/the-sharing-economy-dictionary-of-commonly-used-terms/)
+**Task Requester**: Person on the demand side of marketplaces receiving goods and services.
+(Source: https://rachelbotsman.com/work/the-sharing-economy-dictionary-of-commonly-used-terms/)  
+  
+In this application, a Task Requester would be a user that was looking to find a professional to complete a task for them:  
+  
+Examples Include:
+* A person looking for a contractor to build an extension on their home.
+* A person looking for a person to walk their dogs.
+* A person looking for a house-keeper for clean their home.
 
-**Requester**: Person on the demand side of marketplaces receiving goods and services.
-(Source: https://rachelbotsman.com/work/the-sharing-economy-dictionary-of-commonly-used-terms/)
+**Task Provider**: Person on the supply side of marketplaces providing goods and services.
+(Source: https://rachelbotsman.com/work/the-sharing-economy-dictionary-of-commonly-used-terms/)  
+  
+In this application, a Task Provider would be a user that was looking to complete tasks requested on the application.  
+  
+Examples include:
+* A gardener looking from gardening tasks to perform, such as mowing a lawn, trimming a hedge.
+* A contractor looking for home-remodelling tasks.
+* A house-keeper looking for a cleaning/home-maintenance tasks.
 
 **Bid**: An offer to do work or supply goods at a stated price; a tender. 
 (Source: https://en.oxforddictionaries.com/definition/user)
