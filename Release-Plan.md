@@ -3,25 +3,25 @@
 ### Project Part 4
 | Expected Work | Expected Completion Date |
 | --------------| ---------------|
-| Address TA Feedback | Thursday 1st March 2018 |
-| Create a Code Base <br> a. Make Code Skeleton (Based on UML Diagram) <br> b. Achieve 50% Functionality. <br> c. Review Code and Discuss Improvements/Problems | |
-| Document Code <br> a. Introduce Comments <br> ||
-| Test Code <br> a. Skeleton Tests. <br> b. Complete Tests <br> | |
-| Object Oriented Design <br> a. Update UML Diagram | |
-| Evaluate Code <br> a. Evaluate Project Part 4 Progress. <br> b. Re-valuate Project Part 5 Plan. |  |
+| Address TA Feedback | March 1st 2018 |
+| Create a Code Base <br> a. Make Code Skeleton (Based on UML Diagram) <br> b. Achieve 50% Functionality. <br> c. Review Code and Discuss Improvements/Problems | a. March 4th 2018 <br> b. March 10th 2018 <br> c. March 14th 2018.  |
+| Document Code <br> a. Introduce Comments <br> | March 16th 2018 |
+| Test Code <br> a. Skeleton Tests. <br> b. Complete Tests <br> | March 14th 2018 |
+| Object Oriented Design <br> a. Update UML Diagram | March 18th 2018 |
+| Evaluate Code <br> a. Evaluate Project Part 4 Progress. <br> b. Re-valuate Project Part 5 Plan. | March 18th 2018 |
 <br>
 <br>
 
 ### Project Part 5
 | Expected Work | Expected Completion Date |
 | --------------| ---------------|
-| Address TA Feedback | Thursday 1st March 2018 |
-| Prototype Code Base <br> a. Implement remaining feature functionality. <br> b. Finalize user interface <br> c. Review Code and Discuss Improvements/Problems | |
-| Document Code <br> a. Introduce Comments <br> ||
-| Test Code <br> a. Complete Tests <br> b. Log outstanding issues. | |
-| Object Oriented Design <br> a. Finalize UML Diagram | |
-| Evaluate Code <br> a. Evaluate Project Part 5 Progress. <br> |  |
-| Demo Project <br> a. Practice Runs. <br> b. Prepare videos. <br> | |
+| Address TA Feedback | March 23rd 2018 |
+| Prototype Code Base <br> a. Implement remaining feature functionality. <br> b. Finalize user interface <br> c. Review Code and Discuss Improvements/Problems | a. March 30th 2018 <br> b. March 30th 2018. c. April 4th 2018. |
+| Document Code <br> a. Introduce Comments <br> | a. April 4th 2018. |
+| Test Code <br> a. Complete Tests <br> b. Log outstanding issues. | a. March 30th 2018.  |
+| Object Oriented Design <br> a. Finalize UML Diagram | a. April 8th 2018 |
+| Evaluate Code <br> a. Evaluate Project Part 5 Progress. <br> | a. April 8th 2018 |
+| Demo Project <br> a. Practice Runs. <br> b. Prepare videos. <br> | a. April 4th - 8th. <br> b. April 9th 2018 |
 
 ## Release 1
 
