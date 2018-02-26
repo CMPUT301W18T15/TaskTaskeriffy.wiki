@@ -1,1 +1,1 @@
-[[images/[CMPUT301]_team15_storyboard_mockup.png]]
+[[images/FINAL_storyboad_mockup_Prj_part2.png]]
