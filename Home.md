@@ -17,4 +17,4 @@ This team consists of:
 * [Glossary and Information Sources](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Glossary-and-Information-Sources)
 
 ## Project Part III
-* [UML Diagram]()
+* [UML Diagram](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/UML-Diagram)
