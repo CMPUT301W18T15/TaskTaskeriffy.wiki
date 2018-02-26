@@ -16,7 +16,7 @@
 | Expected Work | Expected Completion Date |
 | --------------| ---------------|
 | Address TA Feedback | March 23rd 2018 |
-| Prototype Code Base <br> a. Implement remaining feature functionality. <br> b. Finalize user interface <br> c. Review Code and Discuss Improvements/Problems | a. March 30th 2018 <br> b. March 30th 2018. c. April 4th 2018. |
+| Prototype Code Base <br> a. Implement remaining feature functionality. <br> b. Finalize user interface <br> c. Review Code and Discuss Improvements/Problems | a. March 30th 2018 <br> b. March 30th 2018. <br> c. April 4th 2018. |
 | Document Code <br> a. Introduce Comments <br> | a. April 4th 2018. |
 | Test Code <br> a. Complete Tests <br> b. Log outstanding issues. | a. March 30th 2018.  |
 | Object Oriented Design <br> a. Finalize UML Diagram | a. April 8th 2018 |
