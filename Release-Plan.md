@@ -1,7 +1,8 @@
 ## Release Plan - Overall Breakdown
 
-## Project Part 4
-| Expected Work | Expected Completion Work |  |
+### Project Part 4
+| Expected Work | Expected Completion Work |
+| --------------| ---------------|
 | Address TA Feedback | Thursday 1st March 2018 |
 | Create a Code Base <br> a. Make Code Skeleton (Based on UML Diagram) <br> b. Achieve 50% Functionality. <br> c. Review Code and Discuss Improvements/Problems | |
 | Document Code <br> a. Introduce Comments <br> ||
