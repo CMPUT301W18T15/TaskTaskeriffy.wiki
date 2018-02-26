@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301W18T15/TaskTaskeriffy/blob/master/Doc/%5BCMPUT301%5D_team15_storyboard_mockup.png)
+[[images/final_storyboard_mockup]]
