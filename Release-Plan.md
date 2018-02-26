@@ -1,14 +1,28 @@
 ## Release Plan - Overall Breakdown
 
 ### Project Part 4
-| Expected Work | Expected Completion Work |
+| Expected Work | Expected Completion Date |
 | --------------| ---------------|
 | Address TA Feedback | Thursday 1st March 2018 |
 | Create a Code Base <br> a. Make Code Skeleton (Based on UML Diagram) <br> b. Achieve 50% Functionality. <br> c. Review Code and Discuss Improvements/Problems | |
 | Document Code <br> a. Introduce Comments <br> ||
 | Test Code <br> a. Skeleton Tests. <br> b. Complete Tests <br> | |
+| Object Oriented Design <br> a. Update UML Diagram | |
+| Evaluate Code <br> a. Evaluate Project Part 4 Progress. <br> b. Re-valuate Project Part 5 Plan. |  |
 <br>
 <br>
+
+### Project Part 5
+| Expected Work | Expected Completion Date |
+| --------------| ---------------|
+| Address TA Feedback | Thursday 1st March 2018 |
+| Prototype Code Base <br> a. Implement remaining feature functionality. <br> b. Finalize user interface <br> c. Review Code and Discuss Improvements/Problems | |
+| Document Code <br> a. Introduce Comments <br> ||
+| Test Code <br> a. Complete Tests <br> b. Log outstanding issues. | |
+| Object Oriented Design <br> a. Finalize UML Diagram | |
+| Evaluate Code <br> a. Evaluate Project Part 5 Progress. <br> |  |
+| Demo Project <br> a. Practice Runs. <br> b. Prepare videos. <br> | |
+
 ## Release 1
 
 _Coming out on 19 March 2018 at 4:00 PM (Part 4)_
@@ -32,8 +46,8 @@ _Coming out on 19 March 2018 at 4:00 PM (Part 4)_
 | 18. View assigned tasks | [US 06.02.01](User-Stories#task-assigned) |  |
 | 19. View myAssigned tasks | [US 06.01.01](User-Stories#task-assigned) |  |
 
-
-
+<br>
+<br>
 ## Release 2
 
 _Coming out on 9 April 2018 at 4:00 PM (Part 5)_
