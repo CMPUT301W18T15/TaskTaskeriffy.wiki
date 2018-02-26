@@ -1,3 +1,1 @@
-Open image in new tab in order to zoom-in.
-
-[[images/team15_storyboard.png]]
+![](https://github.com/CMPUT301W18T15/TaskTaskeriffy/blob/master/Doc/%5BCMPUT301%5D_team15_storyboard_mockup.png)
