@@ -12,7 +12,8 @@ This team consists of:
 
 ## Project Part II
 * [Requirements Specification](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases)
-* [User Interface Mockup & Storyboard](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Interface-Mockup-&-Storyboard)
+* [User Interface Storyboard](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Interface-Storyboard)
+* [User Interface Mockup](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Interface-Mockup)
 * [Release Plan](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Release-Plan)
 * [Glossary and Information Sources](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Glossary-and-Information-Sources)
 
