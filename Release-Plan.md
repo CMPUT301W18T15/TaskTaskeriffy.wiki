@@ -24,7 +24,7 @@
 | Demo Project <br> a. Practice Runs. <br> b. Prepare videos. <br> | a. April 4th - 8th. <br> b. April 9th 2018 |
 <br>
 <br>
-## Release 1
+### Release 1
 
 _Coming out on 19 March 2018 at 4:00 PM (Part 4)_
 
@@ -50,7 +50,7 @@ _Coming out on 19 March 2018 at 4:00 PM (Part 4)_
 <br>
 <br>
 
-## Release 2
+### Release 2
 
 _Coming out on 9 April 2018 at 4:00 PM (Part 5)_
 
