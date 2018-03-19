@@ -57,6 +57,7 @@ _Coming out on 9 April 2018 at 4:00 PM (Part 5)_
 
 | Use Case | Related User Stories | Dependent Use Cases |
 |----------|----------------------|----------------------|
+|Send Notification to Task Requester When Bid is Placed | [US 05.03.01](User-Stories#task-bidding)||
 | 6. Add a Photo | [US 09.01.01](User-Stories#photographs) |  |
 | 7. View Photo | [US 09.02.01](User-Stories#photographs) |  |
 | 11. Search for Tasks | [US 04.01.01](User-Stories#searching), [US 04.02.01](User-Stories#searching) |  |
