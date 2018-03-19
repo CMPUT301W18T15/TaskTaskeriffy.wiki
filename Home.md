@@ -8,21 +8,21 @@ This team consists of:
 * Chengze Li (chengze2)
 
 ## Resource Documentation
-* [User Stories](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Stories)
+* [User Stories](User-Stories)
 
 ## Project Part II
-* [Requirements Specification](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Use-Cases)
-* [User Interface Mockup and Storyboard](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/User-Interface-Storyboard)
-* [Release Plan](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Release-Plan)
-* [Glossary and Information Sources](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/Glossary-and-Information-Sources)
+* [Requirements Specification](Use-Cases)
+* [User Interface Mockup and Storyboard](User-Interface-Storyboard)
+* [Release Plan](Release-Plan)
+* [Glossary and Information Sources](Glossary-and-Information-Sources)
 
 ## Project Part III
-* [UML Diagram](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/UML-Diagram)
+* [UML Diagram](UML-Diagram)
 
 ## Project Part IV
 * [Code Base of Prototype](https://github.com/CMPUT301W18T15/TaskTaskeriffy/tree/master/app/src/main/java/com/example/heesoo/myapplication)
 * [Code Documentation](https://github.com/CMPUT301W18T15/TaskTaskeriffy/tree/master/Doc/Javadoc)
-* [Test Cases](CMPUT301W18T15/TaskTaskeriffy/tree/master/app/src/androidTest/java/com/example/heesoo/myapplication)
+* [Test Cases](https://github.com/CMPUT301W18T15/TaskTaskeriffy/tree/master/app/src/androidTest/java/com/example/heesoo/myapplication)
 * [Object-Oriented Design](UML-Diagram)
 * [Release Planning](Release-Plan)
 * [Reuse Statement](Reuse-Statement)
