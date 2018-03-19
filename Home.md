@@ -20,7 +20,7 @@ This team consists of:
 * [UML Diagram](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/UML-Diagram)
 
 ## Project Part IV
-* [Code Base of Prototype]
+* [Code Base of Prototype](/master/Doc/Javadoc)
 * [Code Documentation]
 * [Test Cases]
 * [Object-Oriented Design]
