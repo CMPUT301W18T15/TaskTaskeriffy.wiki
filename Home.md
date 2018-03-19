@@ -18,3 +18,11 @@ This team consists of:
 
 ## Project Part III
 * [UML Diagram](https://github.com/CMPUT301W18T15/TaskTaskeriffy/wiki/UML-Diagram)
+
+## Project Part IV
+* [Code Base of Prototype]
+* [Code Documentation]
+* [Test Cases]
+* [Object-Oriented Design]
+* [Release Planning]
+* [Reuse Statement]
