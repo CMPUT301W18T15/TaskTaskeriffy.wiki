@@ -31,9 +31,9 @@ This team consists of:
 * [Code Base of Prototype](https://github.com/CMPUT301W18T15/TaskTaskeriffy/tree/master/app/src/main/java/com/example/heesoo/myapplication)
 * [Code Documentation](https://github.com/CMPUT301W18T15/TaskTaskeriffy/tree/master/Doc/Javadoc)
 * [Test Cases](https://github.com/CMPUT301W18T15/TaskTaskeriffy/tree/master/app/src/androidTest/java/com/example/heesoo/myapplication)
-* [Requirements Specification]
-* * [Use Cases]
-* * [User Stories]
+* Requirements Specification
+&nbsp; * [Use Cases]
+&nbsp; * [User Stories]
 * [Object-Oriented Design](Final-UML-Diagram)
 * [Release Planning](Release-Plan)
 * [Reuse Statement](Reuse-Statement)
