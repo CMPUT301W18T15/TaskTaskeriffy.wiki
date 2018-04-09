@@ -38,3 +38,4 @@ This team consists of:
 * [User Interface Mockup and Storyboard](User-Interface-Storyboard)
 * [Release Planning](Release-Plan)
 * [Reuse Statement](Reuse-Statement)
+* [Promo Video](https://www.youtube.com/watch?v=16GpmuTQQGI&amp=&feature=youtu.be)
