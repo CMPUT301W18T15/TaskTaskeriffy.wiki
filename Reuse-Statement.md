@@ -12,5 +12,6 @@ https://github.com/CMPUT301F16T12/CloudyCar/blob/master/.gitignore
 
 ## Public Google Maps API used for GeoMap Functionality
 
-API Key: AIzaSyCTgu8aBfJB4RawCE9HN4iMHwv-3btOSkc <br>
-Restrictions: None
+**API Key**: AIzaSyCTgu8aBfJB4RawCE9HN4iMHwv-3btOSkc 
+<br>
+**Restrictions**: None
