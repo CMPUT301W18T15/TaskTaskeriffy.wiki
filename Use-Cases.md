@@ -422,24 +422,6 @@
 <br>
 <br>
 
-### 25. WOW Factor - In-App Messaging & Calling
-
-|Category|Description|
-|--------|-----------|
-|Participating Actors | Task Provider/Requester |
-|Goal | To sent private messages to other users in the app |
-|Trigger | Task Provider/Requester would like to communicate with another to discuss tasks |
-|PreCondition| Task Requester has assigned a task to a Task Provider |
-|PostCondition | Message is securely send between the two Task Providers/Requesters. |
-|Flow | 1. Task Provider/Requester indicated that they would like to send/read a message. <br> 2. The system would retrieve the messages and display them on the screen/send message. <br> 3. Task Provider/Requester would be able to see the messages on their screen. <br> |
-|Exceptions | 1. Task Provider/Requester may input invalid message. <br> 1.1 The system will prompt the Task Provider/Requester to enter a valid message. <br> 1.2 The system will then save this message. <br> 2. System cannot correctly retrieve/store data/ <br> 2.1. The system informs the Task Provider/Requester of this error. <br> |
-|Include | N/A |
-|Extends | N/A |
-|Related Artifacts | [Wow Factor](User-Stories#wow-factor) |
-
-<br>
-<br>
-
 ### 24. Notification When Bid Is Placed
 
 |Category|Description|
@@ -458,6 +440,44 @@
 <br>
 <br>
 
+### 25. WOW Factor - Rate a User
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Requester |
+|Goal | To rate the performance of a Task Provider when a task is done |
+|Trigger | Task Requester would like to give feedback for the Task Provider's performance |
+|PreCondition| Task Requester has assigned a task to a Task Provider |
+|PostCondition | The Task Provider's rating (within 5 stars) is recalculated |
+|Flow | 1. Task Requester views the details of one of their assigned tasks <br> 2. The system would retrieve the details and display them on the screen to the Task Requester <br> 3. Task Requester would then mark the task as "Done" <br> 4. The Task Requester will then be prompted to log the Task Provider's rating. |
+|Exceptions | 1. System cannot correctly retrieve/store data/ <br> 2.1. The system informs the Task Provider/Requester of this error. <br> |
+|Include | N/A |
+|Extends | N/A |
+|Related Artifacts | [Wow Factor](User-Stories#wow-factor) |
+
+<br>
+<br>
+
+### 26. WOW Factor - View my Statistics
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | Task Requester/Provider |
+|Goal | To view my performance statistics while using TaskTaskeriffy |
+|Trigger | Task Requester/Provider would like to look at their completed tasks, their earnings and their ratings |
+|PreCondition| Task Requester/Provider has logged in to the app |
+|PostCondition | The Task Requester/Provider is able to look at their statistics |
+|Flow | 1. Task Requester/Provider logs in to the app <br> 2. Task Requester would then navigate to their statistics page |
+|Exceptions | 1. System cannot correctly retrieve/store data/ <br> 2.1. The system informs the Task Requester/Provider of this error. <br> |
+|Include | N/A |
+|Extends | N/A |
+|Related Artifacts | [Wow Factor](User-Stories#wow-factor) |
+
+<br>
+<br>
 
 
-On February 25th 2018, the user cases were improved at the request of our assigned TA. These improvements included: replacing the general term "user" with the more specific terms "Task Requester/Provider" and making the hyperlinks more relative.
+
+On February 25th 2018, the use cases were improved at the request of our assigned TA. These improvements included: replacing the general term "user" with the more specific terms "Task Requester/Provider" and making the hyperlinks more relative.
+
+On April 8th 2018, the WOW factor use cases were updated to reflect the most current wow factor functionality decision that the team made upon consultation with the assigned TA.
