@@ -65,4 +65,5 @@ _Coming out on 9 April 2018 at 4:00 PM_
 | 21. Add Geo Map | [US 10.01.01](User-Stories#geolocation-and-maps) |  |
 | 22. View Map | [US 10.02.01](User-Stories#geolocation-and-maps) |  |
 | 23. Making Offline Changes | [US 08.01.01](User-Stories#offline-behavior) |  |
-| 24. WOW Factor - User Statistics (Ratings && More) | ["Wow" Factor](User-Stories#wow-factor) | | 
+| 25. WOW Factor - Rate a User | ["Wow" Factor](User-Stories#wow-factor) | | 
+| 26. WOW Factor - View my Statistics | ["Wow" Factor](User-Stories#wow-factor) | | 
