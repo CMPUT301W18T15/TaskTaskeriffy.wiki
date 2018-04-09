@@ -34,6 +34,7 @@ This team consists of:
 * Requirements Specification <br>
 &nbsp; * [Use Cases](Use-Cases) <br>
 &nbsp; * [User Stories](User-Stories)
-* [Object-Oriented Design](Final-UML-Diagram)
+* [Final UML Diagram](Final-UML-Diagram)
+* [User Interface Mockup and Storyboard](User-Interface-Storyboard)
 * [Release Planning](Release-Plan)
 * [Reuse Statement](Reuse-Statement)
