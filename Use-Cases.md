@@ -422,7 +422,7 @@
 <br>
 <br>
 
-### 24. WOW Factor - In-App Messaging & Calling
+### 25. WOW Factor - In-App Messaging & Calling
 
 |Category|Description|
 |--------|-----------|
@@ -436,6 +436,24 @@
 |Include | N/A |
 |Extends | N/A |
 |Related Artifacts | [Wow Factor](User-Stories#wow-factor) |
+
+<br>
+<br>
+
+### 24. Notification When Bid Is Placed
+
+|Category|Description|
+|--------|-----------|
+|Participating Actors | System |
+|Goal | To send a notification to the user if a bid has been placed on one their tasks. |
+|Trigger | A bid has been placed on one of the user's tasks. |
+|PreCondition| User is login and has at least one task. |
+|PostCondition | User has received a notification on their phone. |
+|Flow | 1. System polls the database to see if a bid has been placed on one the user's tasks. <br> 2 If a bid has been placed, the system produces a notification in order to notify the user. <br> 3. The thread then sleeps for one minute. <br> 4. Repeats the previous activities in a loop until the app is closed. <br> |
+|Exceptions | |
+|Include | N/A |
+|Extends | N/A |
+|Related Artifacts | |
 
 <br>
 <br>
